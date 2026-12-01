@@ -1,0 +1,2 @@
+item_code,description,benchmark_low,benchmark_median,benchmark_high,bids_median_unit_price,n_bids,bids_vs_benchmark,source
+GSE-CART-B,"Enclosed baggage cart, 4-wheel",7000.0,9000.0,11500.0,9150.0,3,1.017,benchmark_ranges_PLACEHOLDER.csv

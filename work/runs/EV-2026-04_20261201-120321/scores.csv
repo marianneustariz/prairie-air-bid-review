@@ -1,0 +1,9 @@
+bid_id,supplier_id,supplier_name,source_file,goods_usd,fees_usd,landed_cost_usd,lead_time_days,on_time_rate,certs_provided,certs_required,blocking_flags,warning_flags,price_score,delivery_score,risk_score,compliance_score,total_score,ready_to_award,rank
+EV-2026-04:S06,S06,Trinity Ramp Solutions,S06_trinity.pdf,241410.28,0,241410.28,60,0.97,2,2,0,0,84.6,86.7,100.0,100.0,90.5,True,1
+EV-2026-04:S12,S12,Sabine Safety Wholesale,S12_sabine.pdf,222013.04,3900.0,225913.04,45,0.92,2,2,0,1,90.4,86.7,85.0,100.0,89.8,True,2
+EV-2026-04:S13,S13,Llano Equipment Leasing & Sales,S13_llano.xlsx,208517.44,0,208517.44,75,0.86,2,2,0,0,97.9,60.0,100.0,100.0,89.2,True,3
+EV-2026-04:S02,S02,Redbird GSE Supply,S02_redbird.xlsx,218702.24,0,218702.24,90,0.91,2,2,0,0,93.3,60.0,100.0,100.0,87.3,True,4
+EV-2026-04:S07,S07,Bluebonnet Industrial Supply,S07_bluebonnet.xlsx,213337.28,0,213337.28,90,0.84,2,2,0,0,95.7,48.3,100.0,100.0,85.4,True,5
+EV-2026-04:S03,S03,Gulf Coast Aviation Equipment,S03_gulf.xlsx,208206.76,0,208206.76,150,0.88,2,2,0,1,98.1,30.0,85.0,100.0,78.7,True,6
+EV-2026-04:S09,S09,Caddo Fleet & Equipment,S09_caddo.xlsx,204155.68,0,204155.68,110,0.78,2,2,0,2,100.0,27.2,70.0,100.0,75.8,True,7
+EV-2026-04:S01,S01,Lone Star Ground Systems,S01_lone.xlsx,221244.68,0,221244.68,75,0.96,1,2,1,0,92.3,76.7,100.0,50.0,83.6,False,8

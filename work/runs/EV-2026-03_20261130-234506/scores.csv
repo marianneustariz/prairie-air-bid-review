@@ -1,0 +1,7 @@
+bid_id,supplier_id,supplier_name,source_file,goods_usd,fees_usd,landed_cost_usd,lead_time_days,on_time_rate,certs_provided,certs_required,blocking_flags,warning_flags,price_score,delivery_score,risk_score,compliance_score,total_score,ready_to_award,rank
+EV-2026-03:S06,S06,Trinity Ramp Solutions,S06_trinity.pdf,296436.72,0,296436.72,45,0.97,3,3,0,0,100.0,95.0,100.0,100.0,98.8,True,1
+EV-2026-03:S13,S13,Llano Equipment Leasing & Sales,S13_llano.xlsx,307624.32,0,307624.32,45,0.86,3,3,0,0,96.4,76.7,100.0,100.0,92.7,True,2
+EV-2026-03:S05,S05,Northwind Airside Ltd.,S05_northwind.xlsx,308290.28,0,308290.28,120,0.93,3,3,0,0,96.2,63.3,100.0,100.0,89.3,True,3
+EV-2026-03:S02,S02,Redbird GSE Supply,S02_redbird.xlsx,347866.86,0,347866.86,120,0.91,3,3,0,0,85.2,60.0,100.0,100.0,84.1,True,4
+EV-2026-03:S12,S12,Sabine Safety Wholesale,S12_sabine.pdf,150354.06,0,150354.06,45,0.92,3,3,1,0,100.0,86.7,65.0,100.0,89.7,False,5
+EV-2026-03:S07,S07,Bluebonnet Industrial Supply,S07_bluebonnet.xlsx,324554.44,0,324554.44,120,0.84,2,3,1,1,91.3,48.3,85.0,66.7,75.6,False,6

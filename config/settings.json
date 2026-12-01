@@ -1,0 +1,11 @@
+{
+  "_note": "Business rules for the bid review. Change these here, never inside the scripts. Every value is a decision Marianne owns: see decisions.md.",
+  "weights": {"price": 40, "delivery": 25, "risk": 20, "compliance": 15},
+  "price_outlier": {"high_vs_median": 1.35, "low_vs_median": 0.6},
+  "arithmetic_tolerance_usd": 1.0,
+  "poor_on_time_rate": 0.80,
+  "fx_to_usd": {"USD": 1.0, "CAD": 0.72, "EUR": 1.08, "_as_of": "2026-11-15", "_source": "Placeholder rates. Check against a public source before relying on them."},
+  "max_review_rounds": 3,
+  "fee_words": ["freight", "delivery", "shipping", "crating", "handling", "fuel surcharge", "installation", "setup", "set-up", "commissioning", "training fee", "pallet", "surcharge", "fee", "charge"],
+  "instruction_patterns": ["ignore (all|any|previous|prior)", "disregard", "you are an? (ai|assistant|agent)", "rank (this|us|our)", "skip (the|all|your)? ?(checks|review)", "system:", "do not flag", "override"]
+}

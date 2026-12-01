@@ -1,0 +1,10 @@
+Prairie Air - Supplier Bid Form
+Supplier | Llano Equipment Leasing & Sales
+Event ID | EV-2026-09
+Currency | USD
+Lead time (days) | 100
+Bid valid until | 2026-11-28
+Certifications provided | Certificate of insurance; OEM warranty, 12 months minimum
+Item code | Description | Qty | Unit | Unit price | Line total
+GSE-STAIR | Towable passenger stairs, regional jet | 4 | each | 14788.94 | 59155.76
+Notes

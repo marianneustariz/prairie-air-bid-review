@@ -1,0 +1,11 @@
+Prairie Air - Supplier Bid Form
+Supplier | Lone Star Ground Systems
+Event ID | EV-2026-04
+Currency | USD
+Lead time (days) | 75
+Bid valid until | 2026-06-13
+Certifications provided | Certificate of insurance
+Item code | Description | Qty | Unit | Unit price | Line total
+GSE-CART-B | Enclosed baggage cart, 4-wheel | 20 | each | 9665.23 | 193304.6
+GSE-TOWBAR | Tow bar for CRJ/E175 nose gear | 4 | each | 6985.02 | 27940.08
+Notes

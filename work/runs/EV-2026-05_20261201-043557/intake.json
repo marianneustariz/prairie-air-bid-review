@@ -1,0 +1,343 @@
+{
+  "rfq": {
+    "event_id": "EV-2026-05",
+    "title": "Ramp safety consumables",
+    "category": "Ground support equipment",
+    "issued": "2026-04-20",
+    "bids_due": "2026-05-11",
+    "required_by": "2026-06-25",
+    "lead_time_limit_days": 45,
+    "items": [
+      {
+        "item_code": "GSE-CHOCK",
+        "description": "Wheel chock, urethane, regional jet",
+        "qty": 240,
+        "unit": "each"
+      },
+      {
+        "item_code": "GSE-CONE",
+        "description": "Safety cone, 28 in, reflective",
+        "qty": 300,
+        "unit": "each"
+      }
+    ],
+    "required_certifications": [
+      "Certificate of insurance",
+      "Signed W-9"
+    ],
+    "buyer": "Dana (fictional)"
+  },
+  "bids": [
+    {
+      "bid_id": "EV-2026-05:S02",
+      "event_id": "EV-2026-05",
+      "supplier_id": "S02",
+      "supplier_name": "Redbird GSE Supply",
+      "source_file": "S02_redbird.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 28,
+      "valid_until": "2026-07-04",
+      "certs": [
+        "Certificate of insurance",
+        "Signed W-9"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CHOCK",
+          "description": "Wheel chock, urethane, regional jet",
+          "qty": 240.0,
+          "quoted_unit": "each",
+          "quoted_price": 59.6,
+          "quoted_total": 14304.0,
+          "raw_price": 59.6,
+          "raw_total": 14304,
+          "source_ref": "S02_redbird.xlsx, sheet 'Bid', row 11",
+          "pack_size": 1,
+          "units_offered": 240.0,
+          "unit_price_usd": 59.6,
+          "line_cost_usd": 14304.0
+        },
+        {
+          "item_code": "GSE-CONE",
+          "description": "Safety cone, 28 in, reflective",
+          "qty": 300.0,
+          "quoted_unit": "each",
+          "quoted_price": 18.59,
+          "quoted_total": 5577.0,
+          "raw_price": 18.59,
+          "raw_total": 5577,
+          "source_ref": "S02_redbird.xlsx, sheet 'Bid', row 12",
+          "pack_size": 1,
+          "units_offered": 300.0,
+          "unit_price_usd": 18.59,
+          "line_cost_usd": 5577.0
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Prairie Air - Supplier Bid Form\nSupplier | Redbird GSE Supply\nEvent ID | EV-2026-05\nCurrency | USD\nLead time (days) | 28\nBid valid until | 2026-07-04\nCertifications provided | Certificate of insurance; Signed W-9\nItem code | Description | Qty | Unit | Unit price | Line total\nGSE-CHOCK | Wheel chock, urethane, regional jet | 240 | each | 59.6 | 14304\nGSE-CONE | Safety cone, 28 in, reflective | 300 | each | 18.59 | 5577\nNotes",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-05:S04",
+      "event_id": "EV-2026-05",
+      "supplier_id": "S04",
+      "supplier_name": "Mesa Tow & Tug Co.",
+      "source_file": "S04_mesa.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 30,
+      "valid_until": "2026-07-04",
+      "certs": [
+        "Certificate of insurance",
+        "Signed W-9"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CHOCK",
+          "qty": 240.0,
+          "quoted_unit": "each",
+          "quoted_price": 68.72,
+          "quoted_total": 16492.8,
+          "raw_price": "68.72",
+          "raw_total": "16,492.80",
+          "source_ref": "S04_mesa.pdf, price table row 2",
+          "pack_size": 1,
+          "units_offered": 240.0,
+          "unit_price_usd": 68.72,
+          "line_cost_usd": 16492.8
+        },
+        {
+          "item_code": "GSE-CONE",
+          "qty": 300.0,
+          "quoted_unit": "each",
+          "quoted_price": 19.84,
+          "quoted_total": 5952.0,
+          "raw_price": "19.84",
+          "raw_total": "5,952.00",
+          "source_ref": "S04_mesa.pdf, price table row 3",
+          "pack_size": 1,
+          "units_offered": 300.0,
+          "unit_price_usd": 19.84,
+          "line_cost_usd": 5952.0
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Mesa Tow & Tug Co. - Quotation\nSupplier: Mesa Tow & Tug Co.\nEvent: EV-2026-05\nCurrency: USD\nLead time: 30 days\nValid until: 2026-07-04\nCertifications: Certificate of insurance; Signed W-9\nItem code Description Qty Unit Unit price Line total\nGSE-CHOCK Wheel chock, urethane, regional jet 240 each 68.72 16,492.80\nGSE-CONE Safety cone, 28 in, reflective 300 each 19.84 5,952.00",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-05:S07",
+      "event_id": "EV-2026-05",
+      "supplier_id": "S07",
+      "supplier_name": null,
+      "source_file": "S07_bluebonnet.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 28,
+      "valid_until": "2026-07-04",
+      "certs": [
+        "Certificate of insurance",
+        "Signed W-9"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CHOCK",
+          "description": "Wheel chock, urethane, regional jet",
+          "qty": 240.0,
+          "quoted_unit": "each",
+          "quoted_price": 103.74,
+          "quoted_total": 24897.6,
+          "raw_price": 103.74,
+          "raw_total": 24897.6,
+          "source_ref": "S07_bluebonnet.xlsx, sheet 'Quotation', row 6",
+          "pack_size": 1,
+          "units_offered": 240.0,
+          "unit_price_usd": 103.74,
+          "line_cost_usd": 24897.6
+        },
+        {
+          "item_code": "GSE-CONE",
+          "description": "Safety cone, 28 in, reflective",
+          "qty": 300.0,
+          "quoted_unit": "each",
+          "quoted_price": 19.58,
+          "quoted_total": 5874.0,
+          "raw_price": 19.58,
+          "raw_total": 5874,
+          "source_ref": "S07_bluebonnet.xlsx, sheet 'Quotation', row 7",
+          "pack_size": 1,
+          "units_offered": 300.0,
+          "unit_price_usd": 19.58,
+          "line_cost_usd": 5874.0
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "BLUEBONNET INDUSTRIAL SUPPLY\nQuotation for Prairie Air procurement\nRef: EV-2026-05\nPart # | Desc. | Quantity | UOM | Price Each | Extended\nGSE-CHOCK | Wheel chock, urethane, regional jet | 240 | each | 103.74 | 24897.6\nGSE-CONE | Safety cone, 28 in, reflective | 300 | each | 19.58 | 5874\nTerms\nCurrency: USD\nDelivery: 28 days ARO\nValid until: 2026-07-04\nCerts: Certificate of insurance, Signed W-9",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-05:S08",
+      "event_id": "EV-2026-05",
+      "supplier_id": "S08",
+      "supplier_name": "Pecos Ground Power",
+      "source_file": "S08_pecos.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 28,
+      "valid_until": "2026-07-04",
+      "certs": [
+        "Certificate of insurance",
+        "Signed W-9"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CHOCK",
+          "qty": 240.0,
+          "quoted_unit": "each",
+          "quoted_price": 65.25,
+          "quoted_total": 15660.0,
+          "raw_price": "65.25",
+          "raw_total": "15,660.00",
+          "source_ref": "S08_pecos.pdf, price table row 2",
+          "pack_size": 1,
+          "units_offered": 240.0,
+          "unit_price_usd": 65.25,
+          "line_cost_usd": 15660.0
+        },
+        {
+          "item_code": "GSE-CONE",
+          "qty": 300.0,
+          "quoted_unit": "each",
+          "quoted_price": 21.05,
+          "quoted_total": 6315.0,
+          "raw_price": "21.05",
+          "raw_total": "6,315.00",
+          "source_ref": "S08_pecos.pdf, price table row 3",
+          "pack_size": 1,
+          "units_offered": 300.0,
+          "unit_price_usd": 21.05,
+          "line_cost_usd": 6315.0
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Pecos Ground Power - Quotation\nSupplier: Pecos Ground Power\nEvent: EV-2026-05\nCurrency: USD\nLead time: 28 days\nValid until: 2026-07-04\nCertifications: Certificate of insurance; Signed W-9\nItem code Description Qty Unit Unit price Line total\nGSE-CHOCK Wheel chock, urethane, regional jet 240 each 65.25 15,660.00\nGSE-CONE Safety cone, 28 in, reflective 300 each 21.05 6,315.00",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-05:S12",
+      "event_id": "EV-2026-05",
+      "supplier_id": "S12",
+      "supplier_name": null,
+      "source_file": "S12_sabine.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 30,
+      "valid_until": "2026-07-04",
+      "certs": [
+        "Certificate of insurance",
+        "Signed W-9"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CHOCK",
+          "description": "Wheel chock, urethane, regional jet",
+          "qty": 240.0,
+          "quoted_unit": "each",
+          "quoted_price": 63.03,
+          "quoted_total": 15127.2,
+          "raw_price": "63.03",
+          "raw_total": "15,127.20",
+          "source_ref": "S12_sabine.pdf, line 'Item GSE-CHOCK'",
+          "pack_size": 1,
+          "units_offered": 240.0,
+          "unit_price_usd": 63.03,
+          "line_cost_usd": 15127.2
+        },
+        {
+          "item_code": "GSE-CONE",
+          "description": "Safety cone, 28 in, reflective",
+          "qty": 300.0,
+          "quoted_unit": "each",
+          "quoted_price": 18.68,
+          "quoted_total": 5604.0,
+          "raw_price": "18.68",
+          "raw_total": "5,604.00",
+          "source_ref": "S12_sabine.pdf, line 'Item GSE-CONE'",
+          "pack_size": 1,
+          "units_offered": 300.0,
+          "unit_price_usd": 18.68,
+          "line_cost_usd": 5604.0
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "QUOTATION - Sabine Safety Wholesale\nEvent: EV-2026-05\nCurrency: USD\nLead time: 30 days\nValid until: 2026-07-04\nCertifications: Certificate of insurance; Signed W-9\nItem GSE-CHOCK: Wheel chock, urethane, regional jet - 240 x USD 63.03 per each = USD 15,127.20\nItem GSE-CONE: Safety cone, 28 in, reflective - 300 x USD 18.68 per each = USD 5,604.00",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-05:S14",
+      "event_id": "EV-2026-05",
+      "supplier_id": "S14",
+      "supplier_name": "Comal Aviation Parts",
+      "source_file": "S14_comal.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 28,
+      "valid_until": "2026-07-04",
+      "certs": [
+        "Signed W-9"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CHOCK",
+          "qty": 240.0,
+          "quoted_unit": "each",
+          "quoted_price": 65.74,
+          "quoted_total": 15777.6,
+          "raw_price": "65.74",
+          "raw_total": "15,777.60",
+          "source_ref": "S14_comal.pdf, price table row 2",
+          "pack_size": 1,
+          "units_offered": 240.0,
+          "unit_price_usd": 65.74,
+          "line_cost_usd": 15777.6
+        },
+        {
+          "item_code": "GSE-CONE",
+          "qty": 300.0,
+          "quoted_unit": "each",
+          "quoted_price": 19.53,
+          "quoted_total": 5859.0,
+          "raw_price": "19.53",
+          "raw_total": "5,859.00",
+          "source_ref": "S14_comal.pdf, price table row 3",
+          "pack_size": 1,
+          "units_offered": 300.0,
+          "unit_price_usd": 19.53,
+          "line_cost_usd": 5859.0
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Comal Aviation Parts - Quotation\nSupplier: Comal Aviation Parts\nEvent: EV-2026-05\nCurrency: USD\nLead time: 28 days\nValid until: 2026-07-04\nCertifications: Signed W-9\nItem code Description Qty Unit Unit price Line total\nGSE-CHOCK Wheel chock, urethane, regional jet 240 each 65.74 15,777.60\nGSE-CONE Safety cone, 28 in, reflective 300 each 19.53 5,859.00",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    }
+  ]
+}

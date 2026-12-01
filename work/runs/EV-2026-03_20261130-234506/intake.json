@@ -1,0 +1,260 @@
+{
+  "rfq": {
+    "event_id": "EV-2026-03",
+    "title": "Ground power units, DFW gates C1-C8",
+    "category": "Ground support equipment",
+    "issued": "2026-03-02",
+    "bids_due": "2026-03-23",
+    "required_by": "2026-07-21",
+    "lead_time_limit_days": 120,
+    "items": [
+      {
+        "item_code": "GSE-GPU-90",
+        "description": "Ground power unit, 90 kVA, 400 Hz, diesel",
+        "qty": 6,
+        "unit": "each"
+      }
+    ],
+    "required_certifications": [
+      "Certificate of insurance",
+      "OEM warranty, 12 months minimum",
+      "EPA Tier 4 Final / CARB engine certificate"
+    ],
+    "buyer": "Dana (fictional)"
+  },
+  "bids": [
+    {
+      "bid_id": "EV-2026-03:S02",
+      "event_id": "EV-2026-03",
+      "supplier_id": "S02",
+      "supplier_name": "Redbird GSE Supply",
+      "source_file": "S02_redbird.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 120,
+      "valid_until": "2026-05-16",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum",
+        "EPA Tier 4 Final / CARB engine certificate"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-GPU-90",
+          "description": "Ground power unit, 90 kVA, 400 Hz, diesel",
+          "qty": 6.0,
+          "quoted_unit": "each",
+          "quoted_price": 57977.81,
+          "quoted_total": 347866.86,
+          "raw_price": 57977.81,
+          "raw_total": 347866.86,
+          "source_ref": "S02_redbird.xlsx, sheet 'Bid', row 11",
+          "pack_size": 1,
+          "units_offered": 6.0,
+          "unit_price_usd": 57977.81,
+          "line_cost_usd": 347866.86
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Prairie Air - Supplier Bid Form\nSupplier | Redbird GSE Supply\nEvent ID | EV-2026-03\nCurrency | USD\nLead time (days) | 120\nBid valid until | 2026-05-16\nCertifications provided | Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate\nItem code | Description | Qty | Unit | Unit price | Line total\nGSE-GPU-90 | Ground power unit, 90 kVA, 400 Hz, diesel | 6 | each | 57977.81 | 347866.86\nNotes",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-03:S05",
+      "event_id": "EV-2026-03",
+      "supplier_id": "S05",
+      "supplier_name": "Northwind Airside Ltd.",
+      "source_file": "S05_northwind.xlsx",
+      "format": "xlsx",
+      "currency": "CAD",
+      "lead_time_days": 120,
+      "valid_until": "2026-05-16",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum",
+        "EPA Tier 4 Final / CARB engine certificate"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-GPU-90",
+          "description": "Ground power unit, 90 kVA, 400 Hz, diesel",
+          "qty": 6.0,
+          "quoted_unit": "each",
+          "quoted_price": 71363.49,
+          "quoted_total": 428180.94,
+          "raw_price": 71363.49,
+          "raw_total": 428180.94,
+          "source_ref": "S05_northwind.xlsx, sheet 'Bid', row 11",
+          "pack_size": 1,
+          "units_offered": 6.0,
+          "unit_price_usd": 51381.7128,
+          "line_cost_usd": 308290.28
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Prairie Air - Supplier Bid Form\nSupplier | Northwind Airside Ltd.\nEvent ID | EV-2026-03\nCurrency | CAD\nLead time (days) | 120\nBid valid until | 2026-05-16\nCertifications provided | Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate\nItem code | Description | Qty | Unit | Unit price | Line total\nGSE-GPU-90 | Ground power unit, 90 kVA, 400 Hz, diesel | 6 | each | 71363.49 | 428180.94\nNotes",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-03:S06",
+      "event_id": "EV-2026-03",
+      "supplier_id": "S06",
+      "supplier_name": null,
+      "source_file": "S06_trinity.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 45,
+      "valid_until": "2026-05-16",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum",
+        "EPA Tier 4 Final / CARB engine certificate"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-GPU-90",
+          "description": "Ground power unit, 90 kVA, 400 Hz, diesel",
+          "qty": 6.0,
+          "quoted_unit": "each",
+          "quoted_price": 49406.12,
+          "quoted_total": 296436.72,
+          "raw_price": "49,406.12",
+          "raw_total": "296,436.72",
+          "source_ref": "S06_trinity.pdf, line 'Item GSE-GPU-90'",
+          "pack_size": 1,
+          "units_offered": 6.0,
+          "unit_price_usd": 49406.12,
+          "line_cost_usd": 296436.72
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "QUOTATION - Trinity Ramp Solutions\nEvent: EV-2026-03\nCurrency: USD\nLead time: 45 days\nValid until: 2026-05-16\nCertifications: Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine\ncertificate\nItem GSE-GPU-90: Ground power unit, 90 kVA, 400 Hz, diesel - 6 x USD 49,406.12 per each = USD\n296,436.72",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-03:S07",
+      "event_id": "EV-2026-03",
+      "supplier_id": "S07",
+      "supplier_name": null,
+      "source_file": "S07_bluebonnet.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 120,
+      "valid_until": "2026-05-16",
+      "certs": [
+        "Certificate of insurance",
+        "EPA Tier 4 Final / CARB engine certificate"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-GPU-90",
+          "description": "Ground power unit, 90 kVA, 400 Hz, diesel",
+          "qty": 6.0,
+          "quoted_unit": "each",
+          "quoted_price": 46364.92,
+          "quoted_total": 324554.44,
+          "raw_price": 46364.92,
+          "raw_total": 324554.44,
+          "source_ref": "S07_bluebonnet.xlsx, sheet 'Quotation', row 6",
+          "pack_size": 1,
+          "units_offered": 6.0,
+          "unit_price_usd": 46364.92,
+          "line_cost_usd": 324554.44
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "BLUEBONNET INDUSTRIAL SUPPLY\nQuotation for Prairie Air procurement\nRef: EV-2026-03\nPart # | Desc. | Quantity | UOM | Price Each | Extended\nGSE-GPU-90 | Ground power unit, 90 kVA, 400 Hz, diesel | 6 | each | 46364.92 | 324554.44\nTerms\nCurrency: USD\nDelivery: 120 days ARO\nValid until: 2026-05-16\nCerts: Certificate of insurance, EPA Tier 4 Final / CARB engine certificate",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-03:S12",
+      "event_id": "EV-2026-03",
+      "supplier_id": "S12",
+      "supplier_name": null,
+      "source_file": "S12_sabine.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 45,
+      "valid_until": "2026-05-16",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum",
+        "EPA Tier 4 Final / CARB engine certificate"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-GPU-90",
+          "description": "Ground power unit, 90 kVA, 400 Hz, diesel",
+          "qty": 6.0,
+          "quoted_unit": "each",
+          "quoted_price": 25059.01,
+          "quoted_total": 150354.06,
+          "raw_price": "25,059.01",
+          "raw_total": "150,354.06",
+          "source_ref": "S12_sabine.pdf, line 'Item GSE-GPU-90'",
+          "pack_size": 1,
+          "units_offered": 6.0,
+          "unit_price_usd": 25059.01,
+          "line_cost_usd": 150354.06
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "QUOTATION - Sabine Safety Wholesale\nEvent: EV-2026-03\nCurrency: USD\nLead time: 45 days\nValid until: 2026-05-16\nCertifications: Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine\ncertificate\nItem GSE-GPU-90: Ground power unit, 90 kVA, 400 Hz, diesel - 6 x USD 25,059.01 per each = USD\n150,354.06",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-03:S13",
+      "event_id": "EV-2026-03",
+      "supplier_id": "S13",
+      "supplier_name": "Llano Equipment Leasing & Sales",
+      "source_file": "S13_llano.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 45,
+      "valid_until": "2026-05-16",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum",
+        "EPA Tier 4 Final / CARB engine certificate"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-GPU-90",
+          "description": "Ground power unit, 90 kVA, 400 Hz, diesel",
+          "qty": 6.0,
+          "quoted_unit": "each",
+          "quoted_price": 51270.72,
+          "quoted_total": 307624.32,
+          "raw_price": 51270.72,
+          "raw_total": 307624.32,
+          "source_ref": "S13_llano.xlsx, sheet 'Bid', row 11",
+          "pack_size": 1,
+          "units_offered": 6.0,
+          "unit_price_usd": 51270.72,
+          "line_cost_usd": 307624.32
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Prairie Air - Supplier Bid Form\nSupplier | Llano Equipment Leasing & Sales\nEvent ID | EV-2026-03\nCurrency | USD\nLead time (days) | 45\nBid valid until | 2026-05-16\nCertifications provided | Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate\nItem code | Description | Qty | Unit | Unit price | Line total\nGSE-GPU-90 | Ground power unit, 90 kVA, 400 Hz, diesel | 6 | each | 51270.72 | 307624.32\nNotes",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    }
+  ]
+}

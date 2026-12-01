@@ -1,0 +1,46 @@
+[
+  {
+    "bid_id": "EV-2026-03:S05",
+    "supplier_id": "S05",
+    "code": "CURRENCY_CONVERTED",
+    "severity": "info",
+    "message": "Quoted in CAD. Converted at 0.72 USD per CAD (rate as of 2026-11-15). The final price depends on the rate on the payment date.",
+    "evidence": "S05_northwind.xlsx: Currency CAD",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  },
+  {
+    "bid_id": "EV-2026-03:S07",
+    "supplier_id": "S07",
+    "code": "MISSING_CERT",
+    "severity": "block",
+    "message": "Required document missing: OEM warranty, 12 months minimum. Ask the supplier for it before award.",
+    "evidence": "S07_bluebonnet.xlsx: certifications listed: Certificate of insurance; EPA Tier 4 Final / CARB engine certificate",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  },
+  {
+    "bid_id": "EV-2026-03:S07",
+    "supplier_id": "S07",
+    "code": "ARITHMETIC",
+    "severity": "warn",
+    "message": "GSE-GPU-90: the line total 324,554.44 does not equal quantity x price (278,189.52). The higher figure is used; ask the supplier which is right.",
+    "evidence": "S07_bluebonnet.xlsx, sheet 'Quotation', row 6",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  },
+  {
+    "bid_id": "EV-2026-03:S12",
+    "supplier_id": "S12",
+    "code": "PRICE_LOW",
+    "severity": "block",
+    "message": "GSE-GPU-90: $25,059.01 each is only 46% of the benchmark middle price ($55,000). Too good to be true: confirm the model, scope and price in writing before award.",
+    "evidence": "S12_sabine.pdf, line 'Item GSE-GPU-90'",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  }
+]

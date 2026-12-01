@@ -1,0 +1,6 @@
+bid_id,supplier_id,code,severity,message,evidence,fix_by,raised_by,review_round
+EV-2026-04:S01,S01,MISSING_CERT,block,Required document missing: Signed W-9. Ask the supplier for it before award.,S01_lone.xlsx: certifications listed: Certificate of insurance,dana,rules,1
+EV-2026-04:S03,S03,LATE_DELIVERY,warn,Delivery in 150 days is later than the 90 days this event allows (needed by 2026-07-19).,S03_gulf.xlsx: lead time 150 days,dana,rules,1
+EV-2026-04:S09,S09,LATE_DELIVERY,warn,Delivery in 110 days is later than the 90 days this event allows (needed by 2026-07-19).,S09_caddo.xlsx: lead time 110 days,dana,rules,1
+EV-2026-04:S09,S09,POOR_HISTORY,warn,Delivered on time in 78% of 8 orders over 3 years (last late delivery 2026-09-10).,supplier_history.csv,dana,rules,1
+EV-2026-04:S12,S12,HIDDEN_FEE,warn,"Extra charge outside the price table: $3,900.00. It is added to this supplier's total cost.","S12_sabine.pdf: ""Prices exclude crating charge of $3,900.00.""",dana,rules,1

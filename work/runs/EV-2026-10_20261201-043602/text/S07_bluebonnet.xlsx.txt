@@ -1,0 +1,11 @@
+BLUEBONNET INDUSTRIAL SUPPLY
+Quotation for Prairie Air procurement
+Ref: EV-2026-10
+Part # | Desc. | Quantity | UOM | Price Each | Extended
+GSE-TUG-E | Electric baggage tug, 4-seat, 6,000 lb drawbar | 6 | each | 65221.49 | 391328.94
+GSE-CHOCK | Wheel chock, urethane, regional jet | 120 | each | 63.84 | 7660.8
+Terms
+Currency: USD
+Delivery: 120 days ARO
+Valid until: 2027-01-23
+Certs: Certificate of insurance, OEM warranty, 12 months minimum, UL or ETL electrical safety listing

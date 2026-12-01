@@ -1,0 +1,22 @@
+{
+  "run_id": "EV-TEST-BROKEN_20261201-013311",
+  "event_dir": "data/raw/events/EV-TEST-BROKEN",
+  "event_id": "EV-TEST-BROKEN",
+  "started_at": "2026-12-01T01:33:11-06:00",
+  "t0": 1796110391.834517,
+  "round": 1,
+  "raw_hashes": {
+    "data/raw/events/EV-TEST-BROKEN/bids/S01_lone.xlsx": "ea06d89351b6ebbd",
+    "data/raw/events/EV-TEST-BROKEN/bids/S02_redbird.xlsx": "c64c447ba7f0404f",
+    "data/raw/events/EV-TEST-BROKEN/bids/S06_trinity.xlsx": "0f1e437e7aac95c5",
+    "data/raw/events/EV-TEST-BROKEN/bids/S09_caddo.xlsx": "41ce3a36689566ff",
+    "data/raw/events/EV-TEST-BROKEN/bids/S13_llano.xlsx": "f32d5d66c4d70fe8",
+    "data/raw/events/EV-TEST-BROKEN/rfq.json": "b6c834a00c7ba83a",
+    "data/raw/suppliers/supplier_history.csv": "2c80ff83f63fadb8",
+    "data/raw/benchmarks/benchmark_ranges_PLACEHOLDER.csv": "8f5a67b80e74932c",
+    "data/raw/benchmarks/usaspending_awards_2026-12-01.csv": "6a03af1f8a24ee7a",
+    "data/raw/benchmarks/usaspending_benchmarks.csv": "e8f77cea7e1e351f"
+  },
+  "benchmark_source": "usaspending_benchmarks.csv (PLACEHOLDER)",
+  "finished_at": "2026-12-01T01:35:49-06:00"
+}

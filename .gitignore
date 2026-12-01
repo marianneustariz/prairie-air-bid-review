@@ -1,0 +1,9 @@
+# Passwords and keys never go to GitHub
+.env
+.streamlit/secrets.toml
+# Local databases
+*.db
+*.sqlite
+__pycache__/
+.venv/
+.DS_Store

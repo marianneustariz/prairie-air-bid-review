@@ -1,0 +1,11 @@
+Pecos Ground Power - Quotation
+Supplier: Pecos Ground Power
+Event: EV-2026-10
+Currency: USD
+Lead time: 90 days
+Valid until: 2027-01-23
+Certifications: Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing
+Item code Description Qty Unit Unit price Line total
+Electric baggage tug, 4-seat, 6,000 lb
+GSE-TUG-E drawbar 6 each 73,331.21 439,987.26
+GSE-CHOCK Wheel chock, urethane, regional jet 120 each 49.64 5,956.80

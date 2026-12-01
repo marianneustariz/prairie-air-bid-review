@@ -1,0 +1,9 @@
+supplier_id,file,currency,lead_time_days,certs,item_code,qty,quoted_unit,quoted_price,pack_size,unit_price_usd,line_cost_usd,problems,source_ref
+S01,S01_lone.xlsx,USD,90,"Certificate of insurance; OEM warranty, 12 months minimum",GSE-LAV,3.0,each,24498.46,1,24498.46,73495.38,,"S01_lone.xlsx, sheet 'Bid', row 11"
+S02,S02_redbird.xlsx,USD,75,"Certificate of insurance; OEM warranty, 12 months minimum",GSE-LAV,3.0,each,23001.12,1,23001.12,69003.36,,"S02_redbird.xlsx, sheet 'Bid', row 11"
+S03,S03_gulf.xlsx,USD,75,"Certificate of insurance; OEM warranty, 12 months minimum",GSE-LAV,3.0,each,24040.8,1,24040.8,72122.4,,"S03_gulf.xlsx, sheet 'Quotation', row 6"
+S04,S04_mesa.pdf,USD,45,"Certificate of insurance; OEM warranty, 12 months minimum",GSE-LAV,3.0,each,43665.66,1,43665.66,130996.98,,"S04_mesa.pdf, price table row 2"
+S06,S06_trinity.pdf,USD,75,"Certificate of insurance; OEM warranty, 12 months minimum",GSE-LAV,3.0,each,22135.75,1,22135.75,66407.25,,"S06_trinity.pdf, line 'Item GSE-LAV'"
+S07,S07_bluebonnet.xlsx,USD,100,"Certificate of insurance; OEM warranty, 12 months minimum",GSE-LAV,3.0,each,25263.62,1,25263.62,75790.86,,"S07_bluebonnet.xlsx, sheet 'Quotation', row 6"
+S08,S08_pecos.pdf,USD,45,"Certificate of insurance; OEM warranty, 12 months minimum",GSE-LAV,3.0,each,25452.61,1,25452.61,76357.83,,"S08_pecos.pdf, price table row 2"
+S11,S11_panhandle.xlsx,USD,90,"OEM warranty, 12 months minimum",GSE-LAV,3.0,each,26071.8,1,26071.8,78215.4,,"S11_panhandle.xlsx, sheet 'Quotation', row 6"

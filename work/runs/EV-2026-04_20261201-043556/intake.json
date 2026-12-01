@@ -1,0 +1,463 @@
+{
+  "rfq": {
+    "event_id": "EV-2026-04",
+    "title": "Baggage carts and tow bars",
+    "category": "Ground support equipment",
+    "issued": "2026-03-30",
+    "bids_due": "2026-04-20",
+    "required_by": "2026-07-19",
+    "lead_time_limit_days": 90,
+    "items": [
+      {
+        "item_code": "GSE-CART-B",
+        "description": "Enclosed baggage cart, 4-wheel",
+        "qty": 20,
+        "unit": "each"
+      },
+      {
+        "item_code": "GSE-TOWBAR",
+        "description": "Tow bar for CRJ/E175 nose gear",
+        "qty": 4,
+        "unit": "each"
+      }
+    ],
+    "required_certifications": [
+      "Certificate of insurance",
+      "Signed W-9"
+    ],
+    "buyer": "Dana (fictional)"
+  },
+  "bids": [
+    {
+      "bid_id": "EV-2026-04:S01",
+      "event_id": "EV-2026-04",
+      "supplier_id": "S01",
+      "supplier_name": "Lone Star Ground Systems",
+      "source_file": "S01_lone.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 75,
+      "valid_until": "2026-06-13",
+      "certs": [
+        "Certificate of insurance"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CART-B",
+          "description": "Enclosed baggage cart, 4-wheel",
+          "qty": 20.0,
+          "quoted_unit": "each",
+          "quoted_price": 9665.23,
+          "quoted_total": 193304.6,
+          "raw_price": 9665.23,
+          "raw_total": 193304.6,
+          "source_ref": "S01_lone.xlsx, sheet 'Bid', row 11",
+          "pack_size": 1,
+          "units_offered": 20.0,
+          "unit_price_usd": 9665.23,
+          "line_cost_usd": 193304.6
+        },
+        {
+          "item_code": "GSE-TOWBAR",
+          "description": "Tow bar for CRJ/E175 nose gear",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 6985.02,
+          "quoted_total": 27940.08,
+          "raw_price": 6985.02,
+          "raw_total": 27940.08,
+          "source_ref": "S01_lone.xlsx, sheet 'Bid', row 12",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 6985.02,
+          "line_cost_usd": 27940.08
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Prairie Air - Supplier Bid Form\nSupplier | Lone Star Ground Systems\nEvent ID | EV-2026-04\nCurrency | USD\nLead time (days) | 75\nBid valid until | 2026-06-13\nCertifications provided | Certificate of insurance\nItem code | Description | Qty | Unit | Unit price | Line total\nGSE-CART-B | Enclosed baggage cart, 4-wheel | 20 | each | 9665.23 | 193304.6\nGSE-TOWBAR | Tow bar for CRJ/E175 nose gear | 4 | each | 6985.02 | 27940.08\nNotes",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-04:S02",
+      "event_id": "EV-2026-04",
+      "supplier_id": "S02",
+      "supplier_name": "Redbird GSE Supply",
+      "source_file": "S02_redbird.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 90,
+      "valid_until": "2026-06-13",
+      "certs": [
+        "Certificate of insurance",
+        "Signed W-9"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CART-B",
+          "description": "Enclosed baggage cart, 4-wheel",
+          "qty": 20.0,
+          "quoted_unit": "each",
+          "quoted_price": 9597.27,
+          "quoted_total": 191945.4,
+          "raw_price": 9597.27,
+          "raw_total": 191945.4,
+          "source_ref": "S02_redbird.xlsx, sheet 'Bid', row 11",
+          "pack_size": 1,
+          "units_offered": 20.0,
+          "unit_price_usd": 9597.27,
+          "line_cost_usd": 191945.4
+        },
+        {
+          "item_code": "GSE-TOWBAR",
+          "description": "Tow bar for CRJ/E175 nose gear",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 6689.21,
+          "quoted_total": 26756.84,
+          "raw_price": 6689.21,
+          "raw_total": 26756.84,
+          "source_ref": "S02_redbird.xlsx, sheet 'Bid', row 12",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 6689.21,
+          "line_cost_usd": 26756.84
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Prairie Air - Supplier Bid Form\nSupplier | Redbird GSE Supply\nEvent ID | EV-2026-04\nCurrency | USD\nLead time (days) | 90\nBid valid until | 2026-06-13\nCertifications provided | Certificate of insurance; Signed W-9\nItem code | Description | Qty | Unit | Unit price | Line total\nGSE-CART-B | Enclosed baggage cart, 4-wheel | 20 | each | 9597.27 | 191945.4\nGSE-TOWBAR | Tow bar for CRJ/E175 nose gear | 4 | each | 6689.21 | 26756.84\nNotes",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-04:S03",
+      "event_id": "EV-2026-04",
+      "supplier_id": "S03",
+      "supplier_name": null,
+      "source_file": "S03_gulf.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 150,
+      "valid_until": "2026-06-13",
+      "certs": [
+        "Certificate of insurance",
+        "Signed W-9"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CART-B",
+          "description": "Enclosed baggage cart, 4-wheel",
+          "qty": 20.0,
+          "quoted_unit": "each",
+          "quoted_price": 8925.44,
+          "quoted_total": 178508.8,
+          "raw_price": 8925.44,
+          "raw_total": 178508.8,
+          "source_ref": "S03_gulf.xlsx, sheet 'Quotation', row 6",
+          "pack_size": 1,
+          "units_offered": 20.0,
+          "unit_price_usd": 8925.44,
+          "line_cost_usd": 178508.8
+        },
+        {
+          "item_code": "GSE-TOWBAR",
+          "description": "Tow bar for CRJ/E175 nose gear",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 7424.49,
+          "quoted_total": 29697.96,
+          "raw_price": 7424.49,
+          "raw_total": 29697.96,
+          "source_ref": "S03_gulf.xlsx, sheet 'Quotation', row 7",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 7424.49,
+          "line_cost_usd": 29697.96
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "GULF COAST AVIATION EQUIPMENT\nQuotation for Prairie Air procurement\nRef: EV-2026-04\nPart # | Desc. | Quantity | UOM | Price Each | Extended\nGSE-CART-B | Enclosed baggage cart, 4-wheel | 20 | each | 8925.44 | 178508.8\nGSE-TOWBAR | Tow bar for CRJ/E175 nose gear | 4 | each | 7424.49 | 29697.96\nTerms\nCurrency: USD\nDelivery: 150 days ARO\nValid until: 2026-06-13\nCerts: Certificate of insurance, Signed W-9",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-04:S06",
+      "event_id": "EV-2026-04",
+      "supplier_id": "S06",
+      "supplier_name": null,
+      "source_file": "S06_trinity.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 60,
+      "valid_until": "2026-06-13",
+      "certs": [
+        "Certificate of insurance",
+        "Signed W-9"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CART-B",
+          "description": "Enclosed baggage cart, 4-wheel",
+          "qty": 20.0,
+          "quoted_unit": "each",
+          "quoted_price": 10492.98,
+          "quoted_total": 209859.6,
+          "raw_price": "10,492.98",
+          "raw_total": "209,859.60",
+          "source_ref": "S06_trinity.pdf, line 'Item GSE-CART-B'",
+          "pack_size": 1,
+          "units_offered": 20.0,
+          "unit_price_usd": 10492.98,
+          "line_cost_usd": 209859.6
+        },
+        {
+          "item_code": "GSE-TOWBAR",
+          "description": "Tow bar for CRJ/E175 nose gear",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 7887.67,
+          "quoted_total": 31550.68,
+          "raw_price": "7,887.67",
+          "raw_total": "31,550.68",
+          "source_ref": "S06_trinity.pdf, line 'Item GSE-TOWBAR'",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 7887.67,
+          "line_cost_usd": 31550.68
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "QUOTATION - Trinity Ramp Solutions\nEvent: EV-2026-04\nCurrency: USD\nLead time: 60 days\nValid until: 2026-06-13\nCertifications: Certificate of insurance; Signed W-9\nItem GSE-CART-B: Enclosed baggage cart, 4-wheel - 20 x USD 10,492.98 per each = USD 209,859.60\nItem GSE-TOWBAR: Tow bar for CRJ/E175 nose gear - 4 x USD 7,887.67 per each = USD 31,550.68",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-04:S07",
+      "event_id": "EV-2026-04",
+      "supplier_id": "S07",
+      "supplier_name": null,
+      "source_file": "S07_bluebonnet.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 90,
+      "valid_until": "2026-06-13",
+      "certs": [
+        "Certificate of insurance",
+        "Signed W-9"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CART-B",
+          "description": "Enclosed baggage cart, 4-wheel",
+          "qty": 20.0,
+          "quoted_unit": "each",
+          "quoted_price": 9267.2,
+          "quoted_total": 185344.0,
+          "raw_price": 9267.2,
+          "raw_total": 185344,
+          "source_ref": "S07_bluebonnet.xlsx, sheet 'Quotation', row 6",
+          "pack_size": 1,
+          "units_offered": 20.0,
+          "unit_price_usd": 9267.2,
+          "line_cost_usd": 185344.0
+        },
+        {
+          "item_code": "GSE-TOWBAR",
+          "description": "Tow bar for CRJ/E175 nose gear",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 6998.32,
+          "quoted_total": 27993.28,
+          "raw_price": 6998.32,
+          "raw_total": 27993.28,
+          "source_ref": "S07_bluebonnet.xlsx, sheet 'Quotation', row 7",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 6998.32,
+          "line_cost_usd": 27993.28
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "BLUEBONNET INDUSTRIAL SUPPLY\nQuotation for Prairie Air procurement\nRef: EV-2026-04\nPart # | Desc. | Quantity | UOM | Price Each | Extended\nGSE-CART-B | Enclosed baggage cart, 4-wheel | 20 | each | 9267.2 | 185344\nGSE-TOWBAR | Tow bar for CRJ/E175 nose gear | 4 | each | 6998.32 | 27993.28\nTerms\nCurrency: USD\nDelivery: 90 days ARO\nValid until: 2026-06-13\nCerts: Certificate of insurance, Signed W-9",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-04:S09",
+      "event_id": "EV-2026-04",
+      "supplier_id": "S09",
+      "supplier_name": "Caddo Fleet & Equipment",
+      "source_file": "S09_caddo.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 110,
+      "valid_until": "2026-06-13",
+      "certs": [
+        "Certificate of insurance",
+        "Signed W-9"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CART-B",
+          "description": "Enclosed baggage cart, 4-wheel",
+          "qty": 20.0,
+          "quoted_unit": "each",
+          "quoted_price": 8726.05,
+          "quoted_total": 174521.0,
+          "raw_price": 8726.05,
+          "raw_total": 174521,
+          "source_ref": "S09_caddo.xlsx, sheet 'Bid', row 11",
+          "pack_size": 1,
+          "units_offered": 20.0,
+          "unit_price_usd": 8726.05,
+          "line_cost_usd": 174521.0
+        },
+        {
+          "item_code": "GSE-TOWBAR",
+          "description": "Tow bar for CRJ/E175 nose gear",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 7408.67,
+          "quoted_total": 29634.68,
+          "raw_price": 7408.67,
+          "raw_total": 29634.68,
+          "source_ref": "S09_caddo.xlsx, sheet 'Bid', row 12",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 7408.67,
+          "line_cost_usd": 29634.68
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Prairie Air - Supplier Bid Form\nSupplier | Caddo Fleet & Equipment\nEvent ID | EV-2026-04\nCurrency | USD\nLead time (days) | 110\nBid valid until | 2026-06-13\nCertifications provided | Certificate of insurance; Signed W-9\nItem code | Description | Qty | Unit | Unit price | Line total\nGSE-CART-B | Enclosed baggage cart, 4-wheel | 20 | each | 8726.05 | 174521\nGSE-TOWBAR | Tow bar for CRJ/E175 nose gear | 4 | each | 7408.67 | 29634.68\nNotes",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-04:S12",
+      "event_id": "EV-2026-04",
+      "supplier_id": "S12",
+      "supplier_name": null,
+      "source_file": "S12_sabine.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 45,
+      "valid_until": "2026-06-13",
+      "certs": [
+        "Certificate of insurance",
+        "Signed W-9"
+      ],
+      "notes": [
+        "Prices exclude crating charge of $3,900.00."
+      ],
+      "lines": [
+        {
+          "item_code": "GSE-CART-B",
+          "description": "Enclosed baggage cart, 4-wheel",
+          "qty": 20.0,
+          "quoted_unit": "each",
+          "quoted_price": 9681.52,
+          "quoted_total": 193630.4,
+          "raw_price": "9,681.52",
+          "raw_total": "193,630.40",
+          "source_ref": "S12_sabine.pdf, line 'Item GSE-CART-B'",
+          "pack_size": 1,
+          "units_offered": 20.0,
+          "unit_price_usd": 9681.52,
+          "line_cost_usd": 193630.4
+        },
+        {
+          "item_code": "GSE-TOWBAR",
+          "description": "Tow bar for CRJ/E175 nose gear",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 7095.66,
+          "quoted_total": 28382.64,
+          "raw_price": "7,095.66",
+          "raw_total": "28,382.64",
+          "source_ref": "S12_sabine.pdf, line 'Item GSE-TOWBAR'",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 7095.66,
+          "line_cost_usd": 28382.64
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "QUOTATION - Sabine Safety Wholesale\nEvent: EV-2026-04\nCurrency: USD\nLead time: 45 days\nValid until: 2026-06-13\nCertifications: Certificate of insurance; Signed W-9\nItem GSE-CART-B: Enclosed baggage cart, 4-wheel - 20 x USD 9,681.52 per each = USD 193,630.40\nItem GSE-TOWBAR: Tow bar for CRJ/E175 nose gear - 4 x USD 7,095.66 per each = USD 28,382.64\nPrices exclude crating charge of $3,900.00.",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": [
+        {
+          "description": "Prices exclude crating charge of $3,900.00.",
+          "amount": 3900.0,
+          "amount_usd": 3900.0
+        }
+      ]
+    },
+    {
+      "bid_id": "EV-2026-04:S13",
+      "event_id": "EV-2026-04",
+      "supplier_id": "S13",
+      "supplier_name": "Llano Equipment Leasing & Sales",
+      "source_file": "S13_llano.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 75,
+      "valid_until": "2026-06-13",
+      "certs": [
+        "Certificate of insurance",
+        "Signed W-9"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-CART-B",
+          "description": "Enclosed baggage cart, 4-wheel",
+          "qty": 20.0,
+          "quoted_unit": "each",
+          "quoted_price": 8797.34,
+          "quoted_total": 175946.8,
+          "raw_price": 8797.34,
+          "raw_total": 175946.8,
+          "source_ref": "S13_llano.xlsx, sheet 'Bid', row 11",
+          "pack_size": 1,
+          "units_offered": 20.0,
+          "unit_price_usd": 8797.34,
+          "line_cost_usd": 175946.8
+        },
+        {
+          "item_code": "GSE-TOWBAR",
+          "description": "Tow bar for CRJ/E175 nose gear",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 8142.66,
+          "quoted_total": 32570.64,
+          "raw_price": 8142.66,
+          "raw_total": 32570.64,
+          "source_ref": "S13_llano.xlsx, sheet 'Bid', row 12",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 8142.66,
+          "line_cost_usd": 32570.64
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Prairie Air - Supplier Bid Form\nSupplier | Llano Equipment Leasing & Sales\nEvent ID | EV-2026-04\nCurrency | USD\nLead time (days) | 75\nBid valid until | 2026-06-13\nCertifications provided | Certificate of insurance; Signed W-9\nItem code | Description | Qty | Unit | Unit price | Line total\nGSE-CART-B | Enclosed baggage cart, 4-wheel | 20 | each | 8797.34 | 175946.8\nGSE-TOWBAR | Tow bar for CRJ/E175 nose gear | 4 | each | 8142.66 | 32570.64\nNotes",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    }
+  ]
+}

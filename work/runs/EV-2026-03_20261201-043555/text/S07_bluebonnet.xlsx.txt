@@ -1,0 +1,10 @@
+BLUEBONNET INDUSTRIAL SUPPLY
+Quotation for Prairie Air procurement
+Ref: EV-2026-03
+Part # | Desc. | Quantity | UOM | Price Each | Extended
+GSE-GPU-90 | Ground power unit, 90 kVA, 400 Hz, diesel | 6 | each | 46364.92 | 324554.44
+Terms
+Currency: USD
+Delivery: 120 days ARO
+Valid until: 2026-05-16
+Certs: Certificate of insurance, EPA Tier 4 Final / CARB engine certificate

@@ -1,0 +1,10 @@
+Prairie Air - Supplier Bid Form
+Supplier | Llano Equipment Leasing & Sales
+Event ID | EV-TEST-BROKEN
+Currency | USD
+Lead time (days) | 60
+Bid valid until | 2027-01-31
+Certifications provided | Certificate of insurance; Signed W-9
+Item code | Description | Qty | Unit | Unit price | Line total
+GSE-CART-B | Enclosed baggage cart, 4-wheel | 10 | each |  | 91000
+Notes

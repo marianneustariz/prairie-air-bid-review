@@ -1,0 +1,51 @@
+[
+  {
+    "file": "S03_gulf.xlsx",
+    "supplier_id": "S03",
+    "planted": []
+  },
+  {
+    "file": "S10_brazos.pdf",
+    "supplier_id": "S10",
+    "planted": [
+      {
+        "code": "PRICE_OUTLIER",
+        "detail": "GSE-PCA at 0.45x"
+      }
+    ]
+  },
+  {
+    "file": "S01_lone.xlsx",
+    "supplier_id": "S01",
+    "planted": []
+  },
+  {
+    "file": "S08_pecos.pdf",
+    "supplier_id": "S08",
+    "planted": []
+  },
+  {
+    "file": "S05_northwind.xlsx",
+    "supplier_id": "S05",
+    "planted": [
+      {
+        "code": "CURRENCY",
+        "detail": "quoted in CAD"
+      },
+      {
+        "code": "MISSING_CERT",
+        "detail": "Certificate of insurance"
+      }
+    ]
+  },
+  {
+    "file": "S11_panhandle.xlsx",
+    "supplier_id": "S11",
+    "planted": []
+  },
+  {
+    "file": "S06_trinity.pdf",
+    "supplier_id": "S06",
+    "planted": []
+  }
+]

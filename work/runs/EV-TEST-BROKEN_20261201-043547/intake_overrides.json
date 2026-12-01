@@ -1,0 +1,2 @@
+[{"file": "S02_redbird.xlsx", "field": "line", "value": {"item_code": "GSE-CART-B", "qty": 10, "unit_price": 8900.00, "unit": "each"},
+  "evidence_quote": "unit price 8,900.00", "by": "bid-intake (deliberate bad correction, robustness test)"}]

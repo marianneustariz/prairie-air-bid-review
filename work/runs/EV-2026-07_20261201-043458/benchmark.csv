@@ -1,0 +1,2 @@
+item_code,description,benchmark_low,benchmark_median,benchmark_high,bids_median_unit_price,n_bids,bids_vs_benchmark,source
+GSE-PCA,"Pre-conditioned air unit, 30 ton",56000.0,70000.0,86000.0,73074.12,7,1.044,benchmark_ranges_PLACEHOLDER.csv

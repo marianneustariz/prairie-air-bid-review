@@ -1,0 +1,2 @@
+item_code,description,benchmark_low,benchmark_median,benchmark_high,bids_median_unit_price,n_bids,bids_vs_benchmark,source
+GSE-GPU-90,"Ground power unit, 90 kVA, 400 Hz, diesel",42000.0,55000.0,68000.0,51270.72,6,0.932,benchmark_ranges_PLACEHOLDER.csv

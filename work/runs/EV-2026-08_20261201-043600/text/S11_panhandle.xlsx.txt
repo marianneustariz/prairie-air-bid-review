@@ -1,0 +1,11 @@
+PANHANDLE AIRPORT PRODUCTS
+Quotation for Prairie Air procurement
+Ref: EV-2026-08
+Part # | Desc. | Quantity | UOM | Price Each | Extended
+GSE-BELT-E | Electric belt loader, 25 ft conveyor | 2 | each | 106872.17 | 213744.34
+GSE-TIRE-T | Replacement tire for baggage tug | 8 | each | 210.35 | 1682.8
+Terms
+Currency: USD
+Delivery: 45 days ARO
+Valid until: 2026-10-17
+Certs: Certificate of insurance, OEM warranty, 12 months minimum, UL or ETL electrical safety listing

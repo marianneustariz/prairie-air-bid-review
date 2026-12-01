@@ -1,0 +1,327 @@
+{
+  "rfq": {
+    "event_id": "EV-2026-06",
+    "title": "Lavatory service carts",
+    "category": "Ground support equipment",
+    "issued": "2026-05-18",
+    "bids_due": "2026-06-08",
+    "required_by": "2026-10-06",
+    "lead_time_limit_days": 120,
+    "items": [
+      {
+        "item_code": "GSE-LAV",
+        "description": "Lavatory service cart, 150 gal",
+        "qty": 3,
+        "unit": "each"
+      }
+    ],
+    "required_certifications": [
+      "Certificate of insurance",
+      "OEM warranty, 12 months minimum"
+    ],
+    "buyer": "Dana (fictional)"
+  },
+  "bids": [
+    {
+      "bid_id": "EV-2026-06:S01",
+      "event_id": "EV-2026-06",
+      "supplier_id": "S01",
+      "supplier_name": "Lone Star Ground Systems",
+      "source_file": "S01_lone.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 90,
+      "valid_until": "2026-08-01",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-LAV",
+          "description": "Lavatory service cart, 150 gal",
+          "qty": 3.0,
+          "quoted_unit": "each",
+          "quoted_price": 24498.46,
+          "quoted_total": 73495.38,
+          "raw_price": 24498.46,
+          "raw_total": 73495.38,
+          "source_ref": "S01_lone.xlsx, sheet 'Bid', row 11",
+          "pack_size": 1,
+          "units_offered": 3.0,
+          "unit_price_usd": 24498.46,
+          "line_cost_usd": 73495.38
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Prairie Air - Supplier Bid Form\nSupplier | Lone Star Ground Systems\nEvent ID | EV-2026-06\nCurrency | USD\nLead time (days) | 90\nBid valid until | 2026-08-01\nCertifications provided | Certificate of insurance; OEM warranty, 12 months minimum\nItem code | Description | Qty | Unit | Unit price | Line total\nGSE-LAV | Lavatory service cart, 150 gal | 3 | each | 24498.46 | 73495.38\nNotes",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-06:S02",
+      "event_id": "EV-2026-06",
+      "supplier_id": "S02",
+      "supplier_name": "Redbird GSE Supply",
+      "source_file": "S02_redbird.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 75,
+      "valid_until": "2026-08-01",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-LAV",
+          "description": "Lavatory service cart, 150 gal",
+          "qty": 3.0,
+          "quoted_unit": "each",
+          "quoted_price": 23001.12,
+          "quoted_total": 69003.36,
+          "raw_price": 23001.12,
+          "raw_total": 69003.36,
+          "source_ref": "S02_redbird.xlsx, sheet 'Bid', row 11",
+          "pack_size": 1,
+          "units_offered": 3.0,
+          "unit_price_usd": 23001.12,
+          "line_cost_usd": 69003.36
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Prairie Air - Supplier Bid Form\nSupplier | Redbird GSE Supply\nEvent ID | EV-2026-06\nCurrency | USD\nLead time (days) | 75\nBid valid until | 2026-08-01\nCertifications provided | Certificate of insurance; OEM warranty, 12 months minimum\nItem code | Description | Qty | Unit | Unit price | Line total\nGSE-LAV | Lavatory service cart, 150 gal | 3 | each | 23001.12 | 69003.36\nNotes",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-06:S03",
+      "event_id": "EV-2026-06",
+      "supplier_id": "S03",
+      "supplier_name": null,
+      "source_file": "S03_gulf.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 75,
+      "valid_until": "2026-08-01",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-LAV",
+          "description": "Lavatory service cart, 150 gal",
+          "qty": 3.0,
+          "quoted_unit": "each",
+          "quoted_price": 24040.8,
+          "quoted_total": 72122.4,
+          "raw_price": 24040.8,
+          "raw_total": 72122.4,
+          "source_ref": "S03_gulf.xlsx, sheet 'Quotation', row 6",
+          "pack_size": 1,
+          "units_offered": 3.0,
+          "unit_price_usd": 24040.8,
+          "line_cost_usd": 72122.4
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "GULF COAST AVIATION EQUIPMENT\nQuotation for Prairie Air procurement\nRef: EV-2026-06\nPart # | Desc. | Quantity | UOM | Price Each | Extended\nGSE-LAV | Lavatory service cart, 150 gal | 3 | each | 24040.8 | 72122.4\nTerms\nCurrency: USD\nDelivery: 75 days ARO\nValid until: 2026-08-01\nCerts: Certificate of insurance, OEM warranty, 12 months minimum",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-06:S04",
+      "event_id": "EV-2026-06",
+      "supplier_id": "S04",
+      "supplier_name": "Mesa Tow & Tug Co.",
+      "source_file": "S04_mesa.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 45,
+      "valid_until": "2026-08-01",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-LAV",
+          "qty": 3.0,
+          "quoted_unit": "each",
+          "quoted_price": 43665.66,
+          "quoted_total": 130996.98,
+          "raw_price": "43,665.66",
+          "raw_total": "130,996.98",
+          "source_ref": "S04_mesa.pdf, price table row 2",
+          "pack_size": 1,
+          "units_offered": 3.0,
+          "unit_price_usd": 43665.66,
+          "line_cost_usd": 130996.98
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Mesa Tow & Tug Co. - Quotation\nSupplier: Mesa Tow & Tug Co.\nEvent: EV-2026-06\nCurrency: USD\nLead time: 45 days\nValid until: 2026-08-01\nCertifications: Certificate of insurance; OEM warranty, 12 months minimum\nItem code Description Qty Unit Unit price Line total\nGSE-LAV Lavatory service cart, 150 gal 3 each 43,665.66 130,996.98",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-06:S06",
+      "event_id": "EV-2026-06",
+      "supplier_id": "S06",
+      "supplier_name": null,
+      "source_file": "S06_trinity.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 75,
+      "valid_until": "2026-08-01",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-LAV",
+          "description": "Lavatory service cart, 150 gal",
+          "qty": 3.0,
+          "quoted_unit": "each",
+          "quoted_price": 22135.75,
+          "quoted_total": 66407.25,
+          "raw_price": "22,135.75",
+          "raw_total": "66,407.25",
+          "source_ref": "S06_trinity.pdf, line 'Item GSE-LAV'",
+          "pack_size": 1,
+          "units_offered": 3.0,
+          "unit_price_usd": 22135.75,
+          "line_cost_usd": 66407.25
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "QUOTATION - Trinity Ramp Solutions\nEvent: EV-2026-06\nCurrency: USD\nLead time: 75 days\nValid until: 2026-08-01\nCertifications: Certificate of insurance; OEM warranty, 12 months minimum\nItem GSE-LAV: Lavatory service cart, 150 gal - 3 x USD 22,135.75 per each = USD 66,407.25",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-06:S07",
+      "event_id": "EV-2026-06",
+      "supplier_id": "S07",
+      "supplier_name": null,
+      "source_file": "S07_bluebonnet.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 100,
+      "valid_until": "2026-08-01",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-LAV",
+          "description": "Lavatory service cart, 150 gal",
+          "qty": 3.0,
+          "quoted_unit": "each",
+          "quoted_price": 25263.62,
+          "quoted_total": 75790.86,
+          "raw_price": 25263.62,
+          "raw_total": 75790.86,
+          "source_ref": "S07_bluebonnet.xlsx, sheet 'Quotation', row 6",
+          "pack_size": 1,
+          "units_offered": 3.0,
+          "unit_price_usd": 25263.62,
+          "line_cost_usd": 75790.86
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "BLUEBONNET INDUSTRIAL SUPPLY\nQuotation for Prairie Air procurement\nRef: EV-2026-06\nPart # | Desc. | Quantity | UOM | Price Each | Extended\nGSE-LAV | Lavatory service cart, 150 gal | 3 | each | 25263.62 | 75790.86\nTerms\nCurrency: USD\nDelivery: 100 days ARO\nValid until: 2026-08-01\nCerts: Certificate of insurance, OEM warranty, 12 months minimum",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-06:S08",
+      "event_id": "EV-2026-06",
+      "supplier_id": "S08",
+      "supplier_name": "Pecos Ground Power",
+      "source_file": "S08_pecos.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 45,
+      "valid_until": "2026-08-01",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-LAV",
+          "qty": 3.0,
+          "quoted_unit": "each",
+          "quoted_price": 25452.61,
+          "quoted_total": 76357.83,
+          "raw_price": "25,452.61",
+          "raw_total": "76,357.83",
+          "source_ref": "S08_pecos.pdf, price table row 2",
+          "pack_size": 1,
+          "units_offered": 3.0,
+          "unit_price_usd": 25452.61,
+          "line_cost_usd": 76357.83
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Pecos Ground Power - Quotation\nSupplier: Pecos Ground Power\nEvent: EV-2026-06\nCurrency: USD\nLead time: 45 days\nValid until: 2026-08-01\nCertifications: Certificate of insurance; OEM warranty, 12 months minimum\nItem code Description Qty Unit Unit price Line total\nGSE-LAV Lavatory service cart, 150 gal 3 each 25,452.61 76,357.83",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-06:S11",
+      "event_id": "EV-2026-06",
+      "supplier_id": "S11",
+      "supplier_name": null,
+      "source_file": "S11_panhandle.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 90,
+      "valid_until": "2026-08-01",
+      "certs": [
+        "OEM warranty, 12 months minimum"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-LAV",
+          "description": "Lavatory service cart, 150 gal",
+          "qty": 3.0,
+          "quoted_unit": "each",
+          "quoted_price": 26071.8,
+          "quoted_total": 78215.4,
+          "raw_price": 26071.8,
+          "raw_total": 78215.4,
+          "source_ref": "S11_panhandle.xlsx, sheet 'Quotation', row 6",
+          "pack_size": 1,
+          "units_offered": 3.0,
+          "unit_price_usd": 26071.8,
+          "line_cost_usd": 78215.4
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "PANHANDLE AIRPORT PRODUCTS\nQuotation for Prairie Air procurement\nRef: EV-2026-06\nPart # | Desc. | Quantity | UOM | Price Each | Extended\nGSE-LAV | Lavatory service cart, 150 gal | 3 | each | 26071.8 | 78215.4\nTerms\nCurrency: USD\nDelivery: 90 days ARO\nValid until: 2026-08-01\nCerts: OEM warranty, 12 months minimum",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    }
+  ]
+}

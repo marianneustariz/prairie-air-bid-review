@@ -1,0 +1,11 @@
+Prairie Air - Supplier Bid Form
+Supplier | Caddo Fleet & Equipment
+Event ID | EV-2026-08
+Currency | USD
+Lead time (days) | 90
+Bid valid until | 2026-10-17
+Certifications provided | Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing
+Item code | Description | Qty | Unit | Unit price | Line total
+GSE-BELT-E | Electric belt loader, 25 ft conveyor | 2 | each | 50996.18 | 101992.36
+GSE-TIRE-T | Replacement tire for baggage tug | 8 | each | 209.79 | 1678.32
+Notes

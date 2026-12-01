@@ -1,0 +1,10 @@
+Prairie Air - Supplier Bid Form
+Supplier | Llano Equipment Leasing & Sales
+Event ID | EV-2026-02
+Currency | USD
+Lead time (days) | 120
+Bid valid until | 2026-04-19
+Certifications provided | Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate
+Item code | Description | Qty | Unit | Unit price | Line total
+GSE-BELT-D | Diesel belt loader, 25 ft conveyor | 3 | each | 90182.45 | 270547.35
+Notes

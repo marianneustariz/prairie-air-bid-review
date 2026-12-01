@@ -1,0 +1,51 @@
+[
+  {
+    "file": "S02_redbird.xlsx",
+    "supplier_id": "S02",
+    "planted": []
+  },
+  {
+    "file": "S07_bluebonnet.xlsx",
+    "supplier_id": "S07",
+    "planted": [
+      {
+        "code": "ARITHMETIC",
+        "detail": "GSE-GPU-90 total does not equal qty x price"
+      },
+      {
+        "code": "MISSING_CERT",
+        "detail": "OEM warranty, 12 months minimum"
+      }
+    ]
+  },
+  {
+    "file": "S13_llano.xlsx",
+    "supplier_id": "S13",
+    "planted": []
+  },
+  {
+    "file": "S05_northwind.xlsx",
+    "supplier_id": "S05",
+    "planted": [
+      {
+        "code": "CURRENCY",
+        "detail": "quoted in CAD"
+      }
+    ]
+  },
+  {
+    "file": "S06_trinity.pdf",
+    "supplier_id": "S06",
+    "planted": []
+  },
+  {
+    "file": "S12_sabine.pdf",
+    "supplier_id": "S12",
+    "planted": [
+      {
+        "code": "PRICE_OUTLIER",
+        "detail": "GSE-GPU-90 at 0.45x"
+      }
+    ]
+  }
+]

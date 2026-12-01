@@ -1,0 +1,11 @@
+Prairie Air - Supplier Bid Form
+Supplier | Llano Equipment Leasing & Sales
+Event ID | EV-2026-04
+Currency | USD
+Lead time (days) | 75
+Bid valid until | 2026-06-13
+Certifications provided | Certificate of insurance; Signed W-9
+Item code | Description | Qty | Unit | Unit price | Line total
+GSE-CART-B | Enclosed baggage cart, 4-wheel | 20 | each | 8797.34 | 175946.8
+GSE-TOWBAR | Tow bar for CRJ/E175 nose gear | 4 | each | 8142.66 | 32570.64
+Notes

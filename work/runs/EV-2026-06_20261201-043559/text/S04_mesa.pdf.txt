@@ -1,0 +1,9 @@
+Mesa Tow & Tug Co. - Quotation
+Supplier: Mesa Tow & Tug Co.
+Event: EV-2026-06
+Currency: USD
+Lead time: 45 days
+Valid until: 2026-08-01
+Certifications: Certificate of insurance; OEM warranty, 12 months minimum
+Item code Description Qty Unit Unit price Line total
+GSE-LAV Lavatory service cart, 150 gal 3 each 43,665.66 130,996.98

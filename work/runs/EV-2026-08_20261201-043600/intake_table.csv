@@ -1,0 +1,16 @@
+supplier_id,file,currency,lead_time_days,certs,item_code,qty,quoted_unit,quoted_price,pack_size,unit_price_usd,line_cost_usd,problems,source_ref
+S01,S01_lone.xlsx,USD,100,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-BELT-E,2.0,each,106489.48,1,106489.48,212978.96,,"S01_lone.xlsx, sheet 'Bid', row 11"
+S01,S01_lone.xlsx,USD,100,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TIRE-T,8.0,each,219.53,1,219.53,1756.24,,"S01_lone.xlsx, sheet 'Bid', row 12"
+S03,S03_gulf.xlsx,USD,60,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-BELT-E,2.0,each,186148.86,1,186148.86,372297.72,,"S03_gulf.xlsx, sheet 'Quotation', row 6"
+S03,S03_gulf.xlsx,USD,60,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TIRE-T,8.0,each,213.82,1,213.82,1710.56,,"S03_gulf.xlsx, sheet 'Quotation', row 7"
+S07,S07_bluebonnet.xlsx,USD,210,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-BELT-E,2.0,each,106042.02,1,106042.02,212084.04,,"S07_bluebonnet.xlsx, sheet 'Quotation', row 6"
+S07,S07_bluebonnet.xlsx,USD,210,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TIRE-T,8.0,each,195.23,1,195.23,1561.84,,"S07_bluebonnet.xlsx, sheet 'Quotation', row 7"
+S09,S09_caddo.xlsx,USD,90,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-BELT-E,2.0,each,50996.18,1,50996.18,101992.36,,"S09_caddo.xlsx, sheet 'Bid', row 11"
+S09,S09_caddo.xlsx,USD,90,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TIRE-T,8.0,each,209.79,1,209.79,1678.32,,"S09_caddo.xlsx, sheet 'Bid', row 12"
+S10,S10_brazos.pdf,,,,,,,,,,,No price lines could be read from this file | Currency 'blank' is missing or unknown,
+S11,S11_panhandle.xlsx,USD,45,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-BELT-E,2.0,each,106872.17,1,106872.17,213744.34,,"S11_panhandle.xlsx, sheet 'Quotation', row 6"
+S11,S11_panhandle.xlsx,USD,45,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TIRE-T,8.0,each,210.35,1,210.35,1682.8,,"S11_panhandle.xlsx, sheet 'Quotation', row 7"
+S12,S12_sabine.pdf,USD,90,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-BELT-E,2.0,each,105832.95,1,105832.95,211665.9,,"S12_sabine.pdf, line 'Item GSE-BELT-E'"
+S12,S12_sabine.pdf,USD,90,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TIRE-T,8.0,each,215.95,1,215.95,1727.6,,"S12_sabine.pdf, line 'Item GSE-TIRE-T'"
+S14,S14_comal.pdf,USD,45,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-BELT-E,2.0,each,95318.45,1,95318.45,190636.9,,"S14_comal.pdf, price table row 2"
+S14,S14_comal.pdf,USD,45,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TIRE-T,8.0,each,204.98,1,204.98,1639.84,,"S14_comal.pdf, price table row 3"

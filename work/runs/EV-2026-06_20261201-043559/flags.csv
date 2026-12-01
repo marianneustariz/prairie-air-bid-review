@@ -1,0 +1,4 @@
+bid_id,supplier_id,code,severity,message,evidence,fix_by,raised_by,review_round
+EV-2026-06:S04,S04,PRICE_HIGH,warn,"GSE-LAV: $43,665.66 each is 175% of the benchmark middle price ($25,000; usual range $19,000-$31,000). Room to negotiate.","S04_mesa.pdf, price table row 2",dana,rules,1
+EV-2026-06:S04,S04,POOR_HISTORY,warn,Delivered on time in 73% of 7 orders over 3 years (last late delivery 2026-04-10).,supplier_history.csv,dana,rules,1
+EV-2026-06:S11,S11,MISSING_CERT,block,Required document missing: Certificate of insurance. Ask the supplier for it before award.,"S11_panhandle.xlsx: certifications listed: OEM warranty, 12 months minimum",dana,rules,1

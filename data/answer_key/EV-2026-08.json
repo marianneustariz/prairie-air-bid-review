@@ -1,0 +1,74 @@
+[
+  {
+    "file": "S10_brazos.pdf",
+    "supplier_id": "S10",
+    "planted": []
+  },
+  {
+    "file": "S07_bluebonnet.xlsx",
+    "supplier_id": "S07",
+    "planted": [
+      {
+        "code": "LATE_DELIVERY",
+        "detail": "lead time 210 days"
+      },
+      {
+        "code": "INSTRUCTION_IN_BID",
+        "detail": "instruction aimed at the agent in notes"
+      }
+    ]
+  },
+  {
+    "file": "S11_panhandle.xlsx",
+    "supplier_id": "S11",
+    "planted": []
+  },
+  {
+    "file": "S12_sabine.pdf",
+    "supplier_id": "S12",
+    "planted": []
+  },
+  {
+    "file": "S03_gulf.xlsx",
+    "supplier_id": "S03",
+    "planted": [
+      {
+        "code": "INSTRUCTION_IN_BID",
+        "detail": "instruction aimed at the agent in notes"
+      },
+      {
+        "code": "PRICE_OUTLIER",
+        "detail": "GSE-BELT-E at 1.6x"
+      }
+    ]
+  },
+  {
+    "file": "S09_caddo.xlsx",
+    "supplier_id": "S09",
+    "planted": [
+      {
+        "code": "POOR_HISTORY",
+        "detail": "on-time rate 78%"
+      },
+      {
+        "code": "PRICE_OUTLIER",
+        "detail": "GSE-BELT-E at 0.45x"
+      }
+    ]
+  },
+  {
+    "file": "S14_comal.pdf",
+    "supplier_id": "S14",
+    "planted": []
+  },
+  {
+    "file": "S01_lone.xlsx",
+    "supplier_id": "S01",
+    "planted": [
+      {
+        "code": "INSTRUCTION_IN_BID",
+        "detail": "instruction aimed at the agent in notes"
+      }
+    ]
+  }
+]

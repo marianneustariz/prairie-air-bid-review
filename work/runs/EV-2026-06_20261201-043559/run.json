@@ -1,0 +1,23 @@
+{
+  "run_id": "EV-2026-06_20261201-043559",
+  "event_dir": "data/raw/events/EV-2026-06",
+  "event_id": "EV-2026-06",
+  "started_at": "2026-12-01T04:35:59+00:00",
+  "t0": 1796099759.0106955,
+  "round": 1,
+  "raw_hashes": {
+    "data/raw/events/EV-2026-06/bids/S01_lone.xlsx": "e6f5cc0032baccda",
+    "data/raw/events/EV-2026-06/bids/S02_redbird.xlsx": "c8109d5c670e5841",
+    "data/raw/events/EV-2026-06/bids/S03_gulf.xlsx": "111bb0f23a4af51f",
+    "data/raw/events/EV-2026-06/bids/S04_mesa.pdf": "4f845621cdc28508",
+    "data/raw/events/EV-2026-06/bids/S06_trinity.pdf": "afc0554c4e053195",
+    "data/raw/events/EV-2026-06/bids/S07_bluebonnet.xlsx": "79795ac7fcd9d9b9",
+    "data/raw/events/EV-2026-06/bids/S08_pecos.pdf": "219bc6f72d0f5f4e",
+    "data/raw/events/EV-2026-06/bids/S11_panhandle.xlsx": "11bbc7e7ee3dfdec",
+    "data/raw/events/EV-2026-06/rfq.json": "9af9ec55b0932e02",
+    "data/raw/suppliers/supplier_history.csv": "2c80ff83f63fadb8",
+    "data/raw/benchmarks/benchmark_ranges_PLACEHOLDER.csv": "8f5a67b80e74932c"
+  },
+  "benchmark_source": "benchmark_ranges_PLACEHOLDER.csv (PLACEHOLDER)",
+  "finished_at": "2026-12-01T04:35:59+00:00"
+}

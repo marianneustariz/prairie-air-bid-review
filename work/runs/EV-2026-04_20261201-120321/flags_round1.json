@@ -1,0 +1,57 @@
+[
+  {
+    "bid_id": "EV-2026-04:S01",
+    "supplier_id": "S01",
+    "code": "MISSING_CERT",
+    "severity": "block",
+    "message": "Required document missing: Signed W-9. Ask the supplier for it before award.",
+    "evidence": "S01_lone.xlsx: certifications listed: Certificate of insurance",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  },
+  {
+    "bid_id": "EV-2026-04:S03",
+    "supplier_id": "S03",
+    "code": "LATE_DELIVERY",
+    "severity": "warn",
+    "message": "Delivery in 150 days is later than the 90 days this event allows (needed by 2026-07-19).",
+    "evidence": "S03_gulf.xlsx: lead time 150 days",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  },
+  {
+    "bid_id": "EV-2026-04:S09",
+    "supplier_id": "S09",
+    "code": "LATE_DELIVERY",
+    "severity": "warn",
+    "message": "Delivery in 110 days is later than the 90 days this event allows (needed by 2026-07-19).",
+    "evidence": "S09_caddo.xlsx: lead time 110 days",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  },
+  {
+    "bid_id": "EV-2026-04:S09",
+    "supplier_id": "S09",
+    "code": "POOR_HISTORY",
+    "severity": "warn",
+    "message": "Delivered on time in 78% of 8 orders over 3 years (last late delivery 2026-09-10).",
+    "evidence": "supplier_history.csv",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  },
+  {
+    "bid_id": "EV-2026-04:S12",
+    "supplier_id": "S12",
+    "code": "HIDDEN_FEE",
+    "severity": "warn",
+    "message": "Extra charge outside the price table: $3,900.00. It is added to this supplier's total cost.",
+    "evidence": "S12_sabine.pdf: \"Prices exclude crating charge of $3,900.00.\"",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  }
+]

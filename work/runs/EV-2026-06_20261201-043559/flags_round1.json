@@ -1,0 +1,35 @@
+[
+  {
+    "bid_id": "EV-2026-06:S04",
+    "supplier_id": "S04",
+    "code": "PRICE_HIGH",
+    "severity": "warn",
+    "message": "GSE-LAV: $43,665.66 each is 175% of the benchmark middle price ($25,000; usual range $19,000-$31,000). Room to negotiate.",
+    "evidence": "S04_mesa.pdf, price table row 2",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  },
+  {
+    "bid_id": "EV-2026-06:S04",
+    "supplier_id": "S04",
+    "code": "POOR_HISTORY",
+    "severity": "warn",
+    "message": "Delivered on time in 73% of 7 orders over 3 years (last late delivery 2026-04-10).",
+    "evidence": "supplier_history.csv",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  },
+  {
+    "bid_id": "EV-2026-06:S11",
+    "supplier_id": "S11",
+    "code": "MISSING_CERT",
+    "severity": "block",
+    "message": "Required document missing: Certificate of insurance. Ask the supplier for it before award.",
+    "evidence": "S11_panhandle.xlsx: certifications listed: OEM warranty, 12 months minimum",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  }
+]

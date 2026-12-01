@@ -1,0 +1,35 @@
+[
+  {
+    "bid_id": "EV-2026-07:S05",
+    "supplier_id": "S05",
+    "code": "CURRENCY_CONVERTED",
+    "severity": "info",
+    "message": "Quoted in CAD. Converted at 0.72 USD per CAD (rate as of 2026-11-15). The final price depends on the rate on the payment date.",
+    "evidence": "S05_northwind.xlsx: Currency CAD",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  },
+  {
+    "bid_id": "EV-2026-07:S05",
+    "supplier_id": "S05",
+    "code": "MISSING_CERT",
+    "severity": "block",
+    "message": "Required document missing: Certificate of insurance. Ask the supplier for it before award.",
+    "evidence": "S05_northwind.xlsx: certifications listed: OEM warranty, 12 months minimum; UL or ETL electrical safety listing",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  },
+  {
+    "bid_id": "EV-2026-07:S10",
+    "supplier_id": "S10",
+    "code": "PRICE_LOW",
+    "severity": "block",
+    "message": "GSE-PCA: $31,272.88 each is only 45% of the benchmark middle price ($70,000). Too good to be true: confirm the model, scope and price in writing before award.",
+    "evidence": "S10_brazos.pdf: override by bid-intake - \"4 of the pre-conditioned air unit, 30 ton (your item GSE-PCA) at $31,272.88 per unit\"",
+    "fix_by": "dana",
+    "raised_by": "rules",
+    "review_round": 1
+  }
+]

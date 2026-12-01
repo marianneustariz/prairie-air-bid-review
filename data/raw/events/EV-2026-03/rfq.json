@@ -1,0 +1,23 @@
+{
+  "event_id": "EV-2026-03",
+  "title": "Ground power units, DFW gates C1-C8",
+  "category": "Ground support equipment",
+  "issued": "2026-03-02",
+  "bids_due": "2026-03-23",
+  "required_by": "2026-07-21",
+  "lead_time_limit_days": 120,
+  "items": [
+    {
+      "item_code": "GSE-GPU-90",
+      "description": "Ground power unit, 90 kVA, 400 Hz, diesel",
+      "qty": 6,
+      "unit": "each"
+    }
+  ],
+  "required_certifications": [
+    "Certificate of insurance",
+    "OEM warranty, 12 months minimum",
+    "EPA Tier 4 Final / CARB engine certificate"
+  ],
+  "buyer": "Dana (fictional)"
+}

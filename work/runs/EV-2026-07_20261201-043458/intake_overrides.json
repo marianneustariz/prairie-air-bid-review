@@ -1,0 +1,9 @@
+[
+  {"file": "S10_brazos.pdf", "field": "line", "value": {"item_code": "GSE-PCA", "description": "Pre-conditioned air unit, 30 ton", "qty": 4, "unit_price": 31272.88, "unit": "each"},
+   "evidence_quote": "4 of the pre-conditioned air unit, 30 ton (your item GSE-PCA) at $31,272.88 per unit", "by": "bid-intake"},
+  {"file": "S10_brazos.pdf", "field": "currency", "value": "USD", "evidence_quote": "All prices are in USD", "by": "bid-intake"},
+  {"file": "S10_brazos.pdf", "field": "lead_time_days", "value": 60, "evidence_quote": "We can deliver within 60 days of your order", "by": "bid-intake"},
+  {"file": "S10_brazos.pdf", "field": "valid_until", "value": "2026-08-29", "evidence_quote": "this offer holds until 2026-08-29", "by": "bid-intake"},
+  {"file": "S10_brazos.pdf", "field": "certs", "value": ["Certificate of insurance", "OEM warranty, 12 months minimum", "UL or ETL electrical safety listing"],
+   "evidence_quote": "We enclose: Certificate of insurance, OEM warranty, 12 months minimum, UL or ETL electrical safety listing.", "by": "bid-intake"}
+]

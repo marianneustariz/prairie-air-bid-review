@@ -1,0 +1,6 @@
+supplier_id,file,currency,lead_time_days,certs,item_code,qty,quoted_unit,quoted_price,pack_size,unit_price_usd,line_cost_usd,problems,source_ref
+S01,S01_lone.xlsx,USD,60,Certificate of insurance; Signed W-9,GSE-CART-B,10.0,each,9150.0,1,9150.0,91500.0,,"S01_lone.xlsx, sheet 'Bid', row 11"
+S02,S02_redbird.xlsx,USD,60,Certificate of insurance; Signed W-9,GSE-CART-B,10.0,each,-8900.0,1,-8900.0,-89000.0,,"S02_redbird.xlsx, sheet 'Bid', row 11"
+S06,S06_trinity.xlsx,USD,60,Certificate of insurance; Signed W-9,GSE-CART-B,10.0,each,9050.0,1,9050.0,90500.0,,"S06_trinity.xlsx, sheet 'Bid', row 11"
+S09,S09_caddo.xlsx,USD,60,Certificate of insurance; Signed W-9,GSE-CART-B,10.0,each,9400.0,1,9400.0,94000.0,,"S09_caddo.xlsx, sheet 'Bid', row 11"
+S13,S13_llano.xlsx,USD,60,Certificate of insurance; Signed W-9,GSE-CART-B,10.0,each,,1,,,,"S13_llano.xlsx, sheet 'Bid', row 11"

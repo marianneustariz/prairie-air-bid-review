@@ -1,0 +1,9 @@
+bid_id,supplier_id,supplier_name,source_file,goods_usd,fees_usd,landed_cost_usd,lead_time_days,on_time_rate,certs_provided,certs_required,blocking_flags,warning_flags,price_score,delivery_score,risk_score,compliance_score,total_score,ready_to_award,rank
+EV-2026-08:S14,S14,Comal Aviation Parts,S14_comal.pdf,192276.74,0,192276.74,45,0.94,3,3,0,0,100.0,90.0,100.0,100.0,97.5,True,1
+EV-2026-08:S12,S12,Sabine Safety Wholesale,S12_sabine.pdf,213393.5,0,213393.5,90,0.92,3,3,0,0,90.1,81.7,100.0,100.0,91.5,True,2
+EV-2026-08:S11,S11,Panhandle Airport Products,S11_panhandle.xlsx,215427.14,0,215427.14,45,0.89,3,3,0,0,89.3,81.7,100.0,100.0,91.1,True,3
+EV-2026-08:S01,S01,Lone Star Ground Systems,S01_lone.xlsx,214735.2,0,214735.2,100,0.96,3,3,1,0,89.5,85.0,65.0,100.0,85.0,False,4
+EV-2026-08:S09,S09,Caddo Fleet & Equipment,S09_caddo.xlsx,103670.68,0,103670.68,90,0.78,3,3,1,1,100.0,58.3,50.0,100.0,79.6,False,5
+EV-2026-08:S07,S07,Bluebonnet Industrial Supply,S07_bluebonnet.xlsx,213645.88,0,213645.88,210,0.84,3,3,1,1,90.0,28.3,50.0,100.0,68.1,False,6
+EV-2026-08:S03,S03,Gulf Coast Aviation Equipment,S03_gulf.xlsx,374008.28,0,374008.28,60,0.88,3,3,1,1,51.4,80.0,50.0,100.0,65.6,False,7
+EV-2026-08:S10,S10,Brazos Aero Support,S10_brazos.pdf,,0,,,0.95,0,3,2,0,0.0,41.7,100.0,0.0,30.4,False,8

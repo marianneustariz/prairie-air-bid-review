@@ -1,0 +1,23 @@
+{
+  "event_id": "EV-2026-07",
+  "title": "Pre-conditioned air units, DFW",
+  "category": "Ground support equipment",
+  "issued": "2026-06-15",
+  "bids_due": "2026-07-06",
+  "required_by": "2027-01-02",
+  "lead_time_limit_days": 180,
+  "items": [
+    {
+      "item_code": "GSE-PCA",
+      "description": "Pre-conditioned air unit, 30 ton",
+      "qty": 4,
+      "unit": "each"
+    }
+  ],
+  "required_certifications": [
+    "Certificate of insurance",
+    "OEM warranty, 12 months minimum",
+    "UL or ETL electrical safety listing"
+  ],
+  "buyer": "Dana (fictional)"
+}

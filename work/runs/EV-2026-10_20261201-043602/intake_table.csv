@@ -1,0 +1,13 @@
+supplier_id,file,currency,lead_time_days,certs,item_code,qty,quoted_unit,quoted_price,pack_size,unit_price_usd,line_cost_usd,problems,source_ref
+S02,S02_redbird.xlsx,USD,45,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TUG-E,6.0,each,72611.24,1,72611.24,435667.44,,"S02_redbird.xlsx, sheet 'Bid', row 11"
+S02,S02_redbird.xlsx,USD,45,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-CHOCK,120.0,each,66.05,1,66.05,7926.0,,"S02_redbird.xlsx, sheet 'Bid', row 12"
+S06,S06_trinity.pdf,USD,100,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TUG-E,6.0,each,64061.61,1,64061.61,384369.66,,"S06_trinity.pdf, line 'Item GSE-TUG-E'"
+S06,S06_trinity.pdf,USD,100,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-CHOCK,120.0,each,62.52,1,62.52,7502.4,,"S06_trinity.pdf, line 'Item GSE-CHOCK'"
+S07,S07_bluebonnet.xlsx,USD,120,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TUG-E,6.0,each,65221.49,1,65221.49,391328.94,,"S07_bluebonnet.xlsx, sheet 'Quotation', row 6"
+S07,S07_bluebonnet.xlsx,USD,120,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-CHOCK,120.0,each,63.84,1,63.84,7660.8,,"S07_bluebonnet.xlsx, sheet 'Quotation', row 7"
+S08,S08_pecos.pdf,USD,90,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TUG-E,6.0,each,73331.21,1,73331.21,439987.26,,"S08_pecos.pdf, price table row 2"
+S08,S08_pecos.pdf,USD,90,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-CHOCK,120.0,each,49.64,1,49.64,5956.8,,"S08_pecos.pdf, price table row 3"
+S12,S12_sabine.pdf,USD,120,"OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TUG-E,6.0,each,92925.65,1,92925.65,557553.9,,"S12_sabine.pdf, line 'Item GSE-TUG-E'"
+S12,S12_sabine.pdf,USD,120,"OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-CHOCK,120.0,each,60.83,1,60.83,7299.6,,"S12_sabine.pdf, line 'Item GSE-CHOCK'"
+S13,S13_llano.xlsx,USD,75,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-TUG-E,6.0,each,74390.45,1,74390.45,446342.7,,"S13_llano.xlsx, sheet 'Bid', row 11"
+S13,S13_llano.xlsx,USD,75,"Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing",GSE-CHOCK,120.0,each,67.56,1,67.56,8107.2,,"S13_llano.xlsx, sheet 'Bid', row 12"

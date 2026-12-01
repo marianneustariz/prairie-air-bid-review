@@ -1,0 +1,7 @@
+bid_id,supplier_id,supplier_name,source_file,goods_usd,fees_usd,landed_cost_usd,lead_time_days,on_time_rate,certs_provided,certs_required,blocking_flags,warning_flags,price_score,delivery_score,risk_score,compliance_score,total_score,ready_to_award,rank
+EV-2026-10:S02,S02,Redbird GSE Supply,S02_redbird.xlsx,443593.44,0,443593.44,45,0.91,3,3,0,0,88.3,85.0,100.0,100.0,91.6,True,1
+EV-2026-10:S08,S08,Pecos Ground Power,S08_pecos.pdf,445944.06,0,445944.06,90,0.9,3,3,0,0,87.9,70.8,100.0,100.0,87.9,True,2
+EV-2026-10:S13,S13,Llano Equipment Leasing & Sales,S13_llano.xlsx,454449.9,0,454449.9,75,0.86,3,3,0,0,86.2,70.4,100.0,100.0,87.1,True,3
+EV-2026-10:S07,S07,Bluebonnet Industrial Supply,S07_bluebonnet.xlsx,398989.74,0,398989.74,120,0.84,3,3,0,0,98.2,48.3,100.0,100.0,86.4,True,4
+EV-2026-10:S06,S06,Trinity Ramp Solutions,S06_trinity.pdf,391872.06,0,391872.06,100,0.97,3,3,1,0,100.0,78.3,65.0,100.0,87.6,False,5
+EV-2026-10:S12,S12,Sabine Safety Wholesale,S12_sabine.pdf,564853.5,0,564853.5,120,0.92,2,3,1,1,69.4,61.7,85.0,66.7,70.2,False,6

@@ -1,0 +1,21 @@
+{
+  "run_id": "EV-2026-02_20261201-043554",
+  "event_dir": "data/raw/events/EV-2026-02",
+  "event_id": "EV-2026-02",
+  "started_at": "2026-12-01T04:35:54+00:00",
+  "t0": 1796099754.4013383,
+  "round": 1,
+  "raw_hashes": {
+    "data/raw/events/EV-2026-02/bids/S04_mesa.pdf": "0497df8a783298d1",
+    "data/raw/events/EV-2026-02/bids/S05_northwind.xlsx": "020ee5a34e3a1286",
+    "data/raw/events/EV-2026-02/bids/S07_bluebonnet.xlsx": "319c0a9dc4ba0aff",
+    "data/raw/events/EV-2026-02/bids/S08_pecos.pdf": "4bcd31a104be8e42",
+    "data/raw/events/EV-2026-02/bids/S10_brazos.pdf": "34bd20e539504921",
+    "data/raw/events/EV-2026-02/bids/S13_llano.xlsx": "54f348653338a496",
+    "data/raw/events/EV-2026-02/rfq.json": "e034de203338dca5",
+    "data/raw/suppliers/supplier_history.csv": "2c80ff83f63fadb8",
+    "data/raw/benchmarks/benchmark_ranges_PLACEHOLDER.csv": "8f5a67b80e74932c"
+  },
+  "benchmark_source": "benchmark_ranges_PLACEHOLDER.csv (PLACEHOLDER)",
+  "finished_at": "2026-12-01T04:35:54+00:00"
+}

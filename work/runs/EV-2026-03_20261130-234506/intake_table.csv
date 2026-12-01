@@ -1,0 +1,7 @@
+supplier_id,file,currency,lead_time_days,certs,item_code,qty,quoted_unit,quoted_price,pack_size,unit_price_usd,line_cost_usd,problems,source_ref
+S02,S02_redbird.xlsx,USD,120,"Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate",GSE-GPU-90,6.0,each,57977.81,1,57977.81,347866.86,,"S02_redbird.xlsx, sheet 'Bid', row 11"
+S05,S05_northwind.xlsx,CAD,120,"Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate",GSE-GPU-90,6.0,each,71363.49,1,51381.7128,308290.28,,"S05_northwind.xlsx, sheet 'Bid', row 11"
+S06,S06_trinity.pdf,USD,45,"Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate",GSE-GPU-90,6.0,each,49406.12,1,49406.12,296436.72,,"S06_trinity.pdf, line 'Item GSE-GPU-90'"
+S07,S07_bluebonnet.xlsx,USD,120,Certificate of insurance; EPA Tier 4 Final / CARB engine certificate,GSE-GPU-90,6.0,each,46364.92,1,46364.92,324554.44,,"S07_bluebonnet.xlsx, sheet 'Quotation', row 6"
+S12,S12_sabine.pdf,USD,45,"Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate",GSE-GPU-90,6.0,each,25059.01,1,25059.01,150354.06,,"S12_sabine.pdf, line 'Item GSE-GPU-90'"
+S13,S13_llano.xlsx,USD,45,"Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate",GSE-GPU-90,6.0,each,51270.72,1,51270.72,307624.32,,"S13_llano.xlsx, sheet 'Bid', row 11"

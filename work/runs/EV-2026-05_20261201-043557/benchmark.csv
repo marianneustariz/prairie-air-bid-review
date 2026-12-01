@@ -1,0 +1,3 @@
+item_code,description,benchmark_low,benchmark_median,benchmark_high,bids_median_unit_price,n_bids,bids_vs_benchmark,source
+GSE-CHOCK,"Wheel chock, urethane, regional jet",45.0,60.0,80.0,65.74,6,1.096,benchmark_ranges_PLACEHOLDER.csv
+GSE-CONE,"Safety cone, 28 in, reflective",12.0,18.0,26.0,19.58,6,1.088,benchmark_ranges_PLACEHOLDER.csv

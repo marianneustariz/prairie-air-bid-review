@@ -1,0 +1,11 @@
+Mesa Tow & Tug Co. - Quotation
+Supplier: Mesa Tow & Tug Co.
+Event: EV-2026-01
+Currency: USD
+Lead time: 90 days
+Valid until: 2026-03-28
+Certifications: Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing
+Item code Description Qty Unit Unit price Line total
+Electric baggage tug, 4-seat, 6,000 lb
+GSE-TUG-E drawbar 4 each 60,985.61 243,942.44
+GSE-TIRE-T Replacement tire for baggage tug 16 each 236.05 3,776.80

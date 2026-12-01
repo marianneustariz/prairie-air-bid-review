@@ -1,0 +1,2 @@
+item_code,description,benchmark_low,benchmark_median,benchmark_high,bids_median_unit_price,n_bids,bids_vs_benchmark,source
+GSE-STAIR,"Towable passenger stairs, regional jet",24000.0,31000.0,39000.0,29348.31,4,0.947,benchmark_ranges_PLACEHOLDER.csv

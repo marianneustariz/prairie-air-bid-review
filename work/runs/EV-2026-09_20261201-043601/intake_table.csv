@@ -1,0 +1,6 @@
+supplier_id,file,currency,lead_time_days,certs,item_code,qty,quoted_unit,quoted_price,pack_size,unit_price_usd,line_cost_usd,problems,source_ref
+S01,S01_lone.xlsx,USD,75,"Certificate of insurance; OEM warranty, 12 months minimum",GSE-STAIR,4.0,each,29348.31,1,29348.31,117393.24,,"S01_lone.xlsx, sheet 'Bid', row 11"
+S02,S02_redbird.xlsx,USD,100,"Certificate of insurance; OEM warranty, 12 months minimum",GSE-STAIR,4.0,each,30970.47,1,30970.47,123881.88,,"S02_redbird.xlsx, sheet 'Bid', row 11"
+S09,S09_caddo.xlsx,USD,120,"Certificate of insurance; OEM warranty, 12 months minimum",GSE-STAIR,4.0,each,27998.51,1,27998.51,111994.04,,"S09_caddo.xlsx, sheet 'Bid', row 11"
+S10,S10_brazos.pdf,,,,,,,,,,,No price lines could be read from this file | Currency 'blank' is missing or unknown,
+S13,S13_llano.xlsx,USD,100,"Certificate of insurance; OEM warranty, 12 months minimum",GSE-STAIR,4.0,each,14788.94,1,14788.94,59155.76,,"S13_llano.xlsx, sheet 'Bid', row 11"

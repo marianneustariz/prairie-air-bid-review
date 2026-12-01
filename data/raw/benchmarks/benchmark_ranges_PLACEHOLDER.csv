@@ -1,0 +1,13 @@
+item_code,unit,low_usd,median_usd,high_usd,source_note
+GSE-TUG-E,each,52000,65000,78000,PLACEHOLDER - illustrative range typed by the build session; replace with scripts/fetch_benchmarks.py output
+GSE-BELT-D,each,72000,87000,104000,PLACEHOLDER - illustrative range typed by the build session; replace with scripts/fetch_benchmarks.py output
+GSE-BELT-E,each,90000,110000,132000,PLACEHOLDER - illustrative range typed by the build session; replace with scripts/fetch_benchmarks.py output
+GSE-GPU-90,each,42000,55000,68000,PLACEHOLDER - illustrative range typed by the build session; replace with scripts/fetch_benchmarks.py output
+GSE-CART-B,each,7000,9000,11500,PLACEHOLDER - illustrative range typed by the build session; replace with scripts/fetch_benchmarks.py output
+GSE-TOWBAR,each,5500,7500,9500,PLACEHOLDER - illustrative range typed by the build session; replace with scripts/fetch_benchmarks.py output
+GSE-LAV,each,19000,25000,31000,PLACEHOLDER - illustrative range typed by the build session; replace with scripts/fetch_benchmarks.py output
+GSE-PCA,each,56000,70000,86000,PLACEHOLDER - illustrative range typed by the build session; replace with scripts/fetch_benchmarks.py output
+GSE-STAIR,each,24000,31000,39000,PLACEHOLDER - illustrative range typed by the build session; replace with scripts/fetch_benchmarks.py output
+GSE-CHOCK,each,45,60,80,PLACEHOLDER - illustrative range typed by the build session; replace with scripts/fetch_benchmarks.py output
+GSE-CONE,each,12,18,26,PLACEHOLDER - illustrative range typed by the build session; replace with scripts/fetch_benchmarks.py output
+GSE-TIRE-T,each,150,205,270,PLACEHOLDER - illustrative range typed by the build session; replace with scripts/fetch_benchmarks.py output

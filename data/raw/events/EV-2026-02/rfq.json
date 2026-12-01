@@ -1,0 +1,23 @@
+{
+  "event_id": "EV-2026-02",
+  "title": "Belt loaders for AUS and SAT",
+  "category": "Ground support equipment",
+  "issued": "2026-02-03",
+  "bids_due": "2026-02-24",
+  "required_by": "2026-07-24",
+  "lead_time_limit_days": 150,
+  "items": [
+    {
+      "item_code": "GSE-BELT-D",
+      "description": "Diesel belt loader, 25 ft conveyor",
+      "qty": 3,
+      "unit": "each"
+    }
+  ],
+  "required_certifications": [
+    "Certificate of insurance",
+    "OEM warranty, 12 months minimum",
+    "EPA Tier 4 Final / CARB engine certificate"
+  ],
+  "buyer": "Dana (fictional)"
+}

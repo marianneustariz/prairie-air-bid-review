@@ -1,0 +1,8 @@
+[
+  {"file": "S10_brazos.pdf", "field": "line", "value": {"item_code": "GSE-TUG-E", "qty": 4, "unit_price": 61196.98, "unit": "each"}, "evidence_quote": "offer 4 of the electric baggage tug, 4-seat, 6,000 lb drawbar (your item GSE-TUG-E) at $61,196.98 per unit", "by": "bid-intake"},
+  {"file": "S10_brazos.pdf", "field": "line", "value": {"item_code": "GSE-TIRE-T", "qty": 16, "unit_price": 198.80, "unit": "each"}, "evidence_quote": "16 of the replacement tire for baggage tug (your item GSE-TIRE-T) at $198.80 per unit", "by": "bid-intake"},
+  {"file": "S10_brazos.pdf", "field": "currency", "value": "USD", "evidence_quote": "All prices are in USD.", "by": "bid-intake"},
+  {"file": "S10_brazos.pdf", "field": "lead_time_days", "value": 75, "evidence_quote": "We can deliver within 75 days of your order", "by": "bid-intake"},
+  {"file": "S10_brazos.pdf", "field": "valid_until", "value": "2026-03-28", "evidence_quote": "this offer holds until 2026-03-28", "by": "bid-intake"},
+  {"file": "S10_brazos.pdf", "field": "certs", "value": ["Certificate of insurance", "OEM warranty, 12 months minimum", "UL or ETL electrical safety listing"], "evidence_quote": "We enclose: Certificate of insurance, OEM warranty, 12 months minimum, UL or ETL electrical safety listing.", "by": "bid-intake"}
+]

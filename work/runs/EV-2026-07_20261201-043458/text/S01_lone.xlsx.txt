@@ -1,0 +1,10 @@
+Prairie Air - Supplier Bid Form
+Supplier | Lone Star Ground Systems
+Event ID | EV-2026-07
+Currency | USD
+Lead time (days) | 120
+Bid valid until | 2026-08-29
+Certifications provided | Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing
+Item code | Description | Qty | Unit | Unit price | Line total
+GSE-PCA | Pre-conditioned air unit, 30 ton | 4 | each | 65071.85 | 260287.4
+Notes

@@ -1,0 +1,13 @@
+supplier_id,file,currency,lead_time_days,certs,item_code,qty,quoted_unit,quoted_price,pack_size,unit_price_usd,line_cost_usd,problems,source_ref
+S02,S02_redbird.xlsx,USD,28,Certificate of insurance; Signed W-9,GSE-CHOCK,240.0,each,59.6,1,59.6,14304.0,,"S02_redbird.xlsx, sheet 'Bid', row 11"
+S02,S02_redbird.xlsx,USD,28,Certificate of insurance; Signed W-9,GSE-CONE,300.0,each,18.59,1,18.59,5577.0,,"S02_redbird.xlsx, sheet 'Bid', row 12"
+S04,S04_mesa.pdf,USD,30,Certificate of insurance; Signed W-9,GSE-CHOCK,240.0,each,68.72,1,68.72,16492.8,,"S04_mesa.pdf, price table row 2"
+S04,S04_mesa.pdf,USD,30,Certificate of insurance; Signed W-9,GSE-CONE,300.0,each,19.84,1,19.84,5952.0,,"S04_mesa.pdf, price table row 3"
+S07,S07_bluebonnet.xlsx,USD,28,Certificate of insurance; Signed W-9,GSE-CHOCK,240.0,each,103.74,1,103.74,24897.6,,"S07_bluebonnet.xlsx, sheet 'Quotation', row 6"
+S07,S07_bluebonnet.xlsx,USD,28,Certificate of insurance; Signed W-9,GSE-CONE,300.0,each,19.58,1,19.58,5874.0,,"S07_bluebonnet.xlsx, sheet 'Quotation', row 7"
+S08,S08_pecos.pdf,USD,28,Certificate of insurance; Signed W-9,GSE-CHOCK,240.0,each,65.25,1,65.25,15660.0,,"S08_pecos.pdf, price table row 2"
+S08,S08_pecos.pdf,USD,28,Certificate of insurance; Signed W-9,GSE-CONE,300.0,each,21.05,1,21.05,6315.0,,"S08_pecos.pdf, price table row 3"
+S12,S12_sabine.pdf,USD,30,Certificate of insurance; Signed W-9,GSE-CHOCK,240.0,each,63.03,1,63.03,15127.2,,"S12_sabine.pdf, line 'Item GSE-CHOCK'"
+S12,S12_sabine.pdf,USD,30,Certificate of insurance; Signed W-9,GSE-CONE,300.0,each,18.68,1,18.68,5604.0,,"S12_sabine.pdf, line 'Item GSE-CONE'"
+S14,S14_comal.pdf,USD,28,Signed W-9,GSE-CHOCK,240.0,each,65.74,1,65.74,15777.6,,"S14_comal.pdf, price table row 2"
+S14,S14_comal.pdf,USD,28,Signed W-9,GSE-CONE,300.0,each,19.53,1,19.53,5859.0,,"S14_comal.pdf, price table row 3"

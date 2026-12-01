@@ -1,0 +1,9 @@
+Pecos Ground Power - Quotation
+Supplier: Pecos Ground Power
+Event: EV-2026-02
+Currency: USD
+Lead time: 100 days
+Valid until: 2026-04-19
+Certifications: Certificate of insurance; OEM warranty, 12 months minimum
+Item code Description Qty Unit Unit price Line total
+GSE-BELT-D Diesel belt loader, 25 ft conveyor 3 each 95,060.09 285,180.27

@@ -1,0 +1,7 @@
+supplier_id,file,currency,lead_time_days,certs,item_code,qty,quoted_unit,quoted_price,pack_size,unit_price_usd,line_cost_usd,problems,source_ref
+S04,S04_mesa.pdf,USD,90,"Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate",GSE-BELT-D,3.0,each,87068.82,1,87068.82,261206.46,,"S04_mesa.pdf, price table row 2"
+S05,S05_northwind.xlsx,CAD,195,"Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate",GSE-BELT-D,3.0,each,131543.38,1,94711.2336,284133.7,,"S05_northwind.xlsx, sheet 'Bid', row 11"
+S07,S07_bluebonnet.xlsx,USD,100,"Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate",GSE-BELT-D,3.0,each,76080.69,1,76080.69,228242.07,,"S07_bluebonnet.xlsx, sheet 'Quotation', row 6"
+S08,S08_pecos.pdf,USD,100,"Certificate of insurance; OEM warranty, 12 months minimum",GSE-BELT-D,3.0,each,95060.09,1,95060.09,285180.27,,"S08_pecos.pdf, price table row 2"
+S10,S10_brazos.pdf,,,,,,,,,,,No price lines could be read from this file | Currency 'blank' is missing or unknown,
+S13,S13_llano.xlsx,USD,120,"Certificate of insurance; OEM warranty, 12 months minimum; EPA Tier 4 Final / CARB engine certificate",GSE-BELT-D,3.0,each,90182.45,1,90182.45,270547.35,,"S13_llano.xlsx, sheet 'Bid', row 11"

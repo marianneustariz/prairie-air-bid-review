@@ -1,0 +1,28 @@
+{
+  "event_id": "EV-2026-05",
+  "title": "Ramp safety consumables",
+  "category": "Ground support equipment",
+  "issued": "2026-04-20",
+  "bids_due": "2026-05-11",
+  "required_by": "2026-06-25",
+  "lead_time_limit_days": 45,
+  "items": [
+    {
+      "item_code": "GSE-CHOCK",
+      "description": "Wheel chock, urethane, regional jet",
+      "qty": 240,
+      "unit": "each"
+    },
+    {
+      "item_code": "GSE-CONE",
+      "description": "Safety cone, 28 in, reflective",
+      "qty": 300,
+      "unit": "each"
+    }
+  ],
+  "required_certifications": [
+    "Certificate of insurance",
+    "Signed W-9"
+  ],
+  "buyer": "Dana (fictional)"
+}

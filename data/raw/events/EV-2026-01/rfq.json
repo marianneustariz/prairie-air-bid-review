@@ -1,0 +1,29 @@
+{
+  "event_id": "EV-2026-01",
+  "title": "Electric baggage tugs for DFW ramp",
+  "category": "Ground support equipment",
+  "issued": "2026-01-12",
+  "bids_due": "2026-02-02",
+  "required_by": "2026-06-02",
+  "lead_time_limit_days": 120,
+  "items": [
+    {
+      "item_code": "GSE-TUG-E",
+      "description": "Electric baggage tug, 4-seat, 6,000 lb drawbar",
+      "qty": 4,
+      "unit": "each"
+    },
+    {
+      "item_code": "GSE-TIRE-T",
+      "description": "Replacement tire for baggage tug",
+      "qty": 16,
+      "unit": "each"
+    }
+  ],
+  "required_certifications": [
+    "Certificate of insurance",
+    "OEM warranty, 12 months minimum",
+    "UL or ETL electrical safety listing"
+  ],
+  "buyer": "Dana (fictional)"
+}

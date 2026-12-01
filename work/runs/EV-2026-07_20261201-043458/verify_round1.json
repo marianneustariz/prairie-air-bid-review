@@ -1,0 +1,62 @@
+[
+  {
+    "check": "Every bid file is in the results",
+    "passed": true,
+    "detail": "7 files, 7 scored"
+  },
+  {
+    "check": "Landed cost recomputed for S01_lone.xlsx",
+    "passed": true,
+    "detail": "recomputed 260,287.40 vs scored 260,287.40"
+  },
+  {
+    "check": "Landed cost recomputed for S03_gulf.xlsx",
+    "passed": true,
+    "detail": "recomputed 305,201.36 vs scored 305,201.36"
+  },
+  {
+    "check": "Landed cost recomputed for S05_northwind.xlsx",
+    "passed": true,
+    "detail": "recomputed 270,556.99 vs scored 270,556.99"
+  },
+  {
+    "check": "Landed cost recomputed for S06_trinity.pdf",
+    "passed": true,
+    "detail": "recomputed 300,456.92 vs scored 300,456.92"
+  },
+  {
+    "check": "Landed cost recomputed for S08_pecos.pdf",
+    "passed": true,
+    "detail": "recomputed 325,442.40 vs scored 325,442.40"
+  },
+  {
+    "check": "Landed cost recomputed for S10_brazos.pdf",
+    "passed": true,
+    "detail": "recomputed 125,091.52 vs scored 125,091.52"
+  },
+  {
+    "check": "Landed cost recomputed for S11_panhandle.xlsx",
+    "passed": true,
+    "detail": "recomputed 292,296.48 vs scored 292,296.48"
+  },
+  {
+    "check": "Ready bids are ranked by score, highest first",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "No bid with a blocking flag is marked ready to award",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "Every flag has evidence",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "Raw files unchanged since the start",
+    "passed": true,
+    "detail": ""
+  }
+]

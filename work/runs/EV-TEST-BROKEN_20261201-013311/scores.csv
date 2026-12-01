@@ -1,0 +1,6 @@
+bid_id,supplier_id,supplier_name,source_file,goods_usd,fees_usd,landed_cost_usd,lead_time_days,on_time_rate,certs_provided,certs_required,blocking_flags,warning_flags,price_score,delivery_score,risk_score,compliance_score,total_score,ready_to_award,rank
+EV-TEST-BROKEN:S06,S06,Trinity Ramp Solutions,S06_trinity.xlsx,90500.0,0,90500.0,60,0.97,2,2,0,0,100.0,86.7,100.0,100.0,96.7,True,1
+EV-TEST-BROKEN:S01,S01,Lone Star Ground Systems,S01_lone.xlsx,91500.0,0,91500.0,60,0.96,2,2,1,0,98.9,85.0,65.0,100.0,88.8,False,2
+EV-TEST-BROKEN:S09,S09,Caddo Fleet & Equipment,S09_caddo.xlsx,94000.0,0,94000.0,60,0.78,2,2,1,1,96.3,55.0,50.0,100.0,77.3,False,3
+EV-TEST-BROKEN:S02,S02,Redbird GSE Supply,S02_redbird.xlsx,,0,,60,0.91,2,2,1,0,0.0,76.7,65.0,100.0,47.2,False,4
+EV-TEST-BROKEN:S13,S13,Llano Equipment Leasing & Sales,S13_llano.xlsx,,0,,60,0.86,2,2,1,0,0.0,68.3,65.0,100.0,45.1,False,5

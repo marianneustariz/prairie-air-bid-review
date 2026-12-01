@@ -1,0 +1,8 @@
+bid_id,supplier_id,supplier_name,source_file,goods_usd,fees_usd,landed_cost_usd,lead_time_days,on_time_rate,certs_provided,certs_required,blocking_flags,warning_flags,price_score,delivery_score,risk_score,compliance_score,total_score,ready_to_award,rank
+EV-2026-01:S10,S10,Brazos Aero Support,S10_brazos.pdf,247968.72,0,247968.72,75,0.95,3,3,0,0,97.9,85.4,100.0,100.0,95.5,True,1
+EV-2026-01:S12,S12,Sabine Safety Wholesale,S12_sabine.pdf,264509.92,0,264509.92,90,0.92,3,3,0,0,91.8,74.2,100.0,100.0,90.3,True,2
+EV-2026-01:S07,S07,Bluebonnet Industrial Supply,S07_bluebonnet.xlsx,265085.6,0,265085.6,45,0.84,3,3,0,0,91.6,73.3,100.0,100.0,90.0,True,3
+EV-2026-01:S04,S04,Mesa Tow & Tug Co.,S04_mesa.pdf,247719.24,0,247719.24,90,0.73,3,3,0,1,98.0,42.5,85.0,100.0,81.8,True,4
+EV-2026-01:S06,S06,Trinity Ramp Solutions,S06_trinity.pdf,242693.16,0,242693.16,45,0.97,2,3,1,0,100.0,95.0,100.0,66.7,93.8,False,5
+EV-2026-01:S01,S01,Lone Star Ground Systems,S01_lone.xlsx,244876.04,0,244876.04,60,0.96,3,3,1,0,99.1,93.3,65.0,100.0,91.0,False,6
+EV-2026-01:S02,S02,Redbird GSE Supply,S02_redbird.xlsx,126416.16,0,126416.16,100,0.91,3,3,1,0,100.0,68.3,65.0,100.0,85.1,False,7

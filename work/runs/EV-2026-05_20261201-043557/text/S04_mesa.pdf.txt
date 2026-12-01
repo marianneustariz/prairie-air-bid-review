@@ -1,0 +1,10 @@
+Mesa Tow & Tug Co. - Quotation
+Supplier: Mesa Tow & Tug Co.
+Event: EV-2026-05
+Currency: USD
+Lead time: 30 days
+Valid until: 2026-07-04
+Certifications: Certificate of insurance; Signed W-9
+Item code Description Qty Unit Unit price Line total
+GSE-CHOCK Wheel chock, urethane, regional jet 240 each 68.72 16,492.80
+GSE-CONE Safety cone, 28 in, reflective 300 each 19.84 5,952.00

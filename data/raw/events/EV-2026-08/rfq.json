@@ -1,0 +1,29 @@
+{
+  "event_id": "EV-2026-08",
+  "title": "Electric belt loaders, pilot fleet",
+  "category": "Ground support equipment",
+  "issued": "2026-08-03",
+  "bids_due": "2026-08-24",
+  "required_by": "2027-01-21",
+  "lead_time_limit_days": 150,
+  "items": [
+    {
+      "item_code": "GSE-BELT-E",
+      "description": "Electric belt loader, 25 ft conveyor",
+      "qty": 2,
+      "unit": "each"
+    },
+    {
+      "item_code": "GSE-TIRE-T",
+      "description": "Replacement tire for baggage tug",
+      "qty": 8,
+      "unit": "each"
+    }
+  ],
+  "required_certifications": [
+    "Certificate of insurance",
+    "OEM warranty, 12 months minimum",
+    "UL or ETL electrical safety listing"
+  ],
+  "buyer": "Dana (fictional)"
+}

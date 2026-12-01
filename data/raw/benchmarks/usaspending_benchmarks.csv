@@ -1,0 +1,13 @@
+item_code,unit,low_usd,median_usd,high_usd,n_awards,source_note
+GSE-TUG-E,each,52000,65000,78000,0,PLACEHOLDER kept: only 0 usable USAspending awards
+GSE-BELT-D,each,72000,87000,104000,0,PLACEHOLDER kept: only 0 usable USAspending awards
+GSE-BELT-E,each,90000,110000,132000,0,PLACEHOLDER kept: only 0 usable USAspending awards
+GSE-GPU-90,each,42000,55000,68000,2,PLACEHOLDER kept: only 2 usable USAspending awards
+GSE-CART-B,each,7000,9000,11500,0,PLACEHOLDER kept: only 0 usable USAspending awards
+GSE-TOWBAR,each,5500,7500,9500,1,PLACEHOLDER kept: only 1 usable USAspending awards
+GSE-LAV,each,19000,25000,31000,0,PLACEHOLDER kept: only 0 usable USAspending awards
+GSE-PCA,each,56000,70000,86000,0,PLACEHOLDER kept: only 0 usable USAspending awards
+GSE-STAIR,each,24000,31000,39000,0,PLACEHOLDER kept: only 0 usable USAspending awards
+GSE-CHOCK,each,45,60,80,0,PLACEHOLDER kept: only 0 usable USAspending awards
+GSE-CONE,each,12,18,26,0,PLACEHOLDER kept: only 0 usable USAspending awards
+GSE-TIRE-T,each,150,205,270,0,PLACEHOLDER kept: only 0 usable USAspending awards

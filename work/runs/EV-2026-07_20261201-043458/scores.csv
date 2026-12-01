@@ -1,0 +1,8 @@
+bid_id,supplier_id,supplier_name,source_file,goods_usd,fees_usd,landed_cost_usd,lead_time_days,on_time_rate,certs_provided,certs_required,blocking_flags,warning_flags,price_score,delivery_score,risk_score,compliance_score,total_score,ready_to_award,rank
+EV-2026-07:S01,S01,Lone Star Ground Systems,S01_lone.xlsx,260287.4,0,260287.4,120,0.96,3,3,0,0,100.0,85.0,100.0,100.0,96.2,True,1
+EV-2026-07:S06,S06,Trinity Ramp Solutions,S06_trinity.pdf,300456.92,0,300456.92,45,0.97,3,3,0,0,86.6,95.0,100.0,100.0,93.4,True,2
+EV-2026-07:S11,S11,Panhandle Airport Products,S11_panhandle.xlsx,292296.48,0,292296.48,90,0.89,3,3,0,0,89.0,81.7,100.0,100.0,91.0,True,3
+EV-2026-07:S08,S08,Pecos Ground Power,S08_pecos.pdf,325442.4,0,325442.4,45,0.9,3,3,0,0,80.0,83.3,100.0,100.0,87.8,True,4
+EV-2026-07:S03,S03,Gulf Coast Aviation Equipment,S03_gulf.xlsx,305201.36,0,305201.36,120,0.88,3,3,0,0,85.3,71.7,100.0,100.0,87.0,True,5
+EV-2026-07:S10,S10,Brazos Aero Support,S10_brazos.pdf,125091.52,0,125091.52,60,0.95,3,3,1,0,100.0,91.7,65.0,100.0,90.9,False,6
+EV-2026-07:S05,S05,Northwind Airside Ltd.,S05_northwind.xlsx,270556.99,0,270556.99,60,0.93,2,3,1,0,96.2,88.3,100.0,66.7,90.6,False,7

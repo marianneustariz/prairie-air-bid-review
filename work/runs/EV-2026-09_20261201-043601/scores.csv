@@ -1,0 +1,6 @@
+bid_id,supplier_id,supplier_name,source_file,goods_usd,fees_usd,landed_cost_usd,lead_time_days,on_time_rate,certs_provided,certs_required,blocking_flags,warning_flags,price_score,delivery_score,risk_score,compliance_score,total_score,ready_to_award,rank
+EV-2026-09:S01,S01,Lone Star Ground Systems,S01_lone.xlsx,117393.24,850.0,118243.24,75,0.96,2,2,0,1,94.7,87.1,85.0,100.0,91.7,True,1
+EV-2026-09:S09,S09,Caddo Fleet & Equipment,S09_caddo.xlsx,111994.04,0,111994.04,120,0.78,2,2,0,1,100.0,38.3,85.0,100.0,81.6,True,2
+EV-2026-09:S13,S13,Llano Equipment Leasing & Sales,S13_llano.xlsx,59155.76,0,59155.76,100,0.86,2,2,1,0,100.0,60.0,65.0,100.0,83.0,False,3
+EV-2026-09:S02,S02,Redbird GSE Supply,S02_redbird.xlsx,123881.88,0,123881.88,100,0.91,2,2,1,0,90.4,68.3,65.0,100.0,81.2,False,4
+EV-2026-09:S10,S10,Brazos Aero Support,S10_brazos.pdf,,0,,,0.95,0,2,3,0,0.0,41.7,65.0,0.0,23.4,False,5

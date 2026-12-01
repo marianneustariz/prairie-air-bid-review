@@ -1,0 +1,10 @@
+Prairie Air - Supplier Bid Form
+Supplier | Redbird GSE Supply
+Event ID | EV-2026-06
+Currency | USD
+Lead time (days) | 75
+Bid valid until | 2026-08-01
+Certifications provided | Certificate of insurance; OEM warranty, 12 months minimum
+Item code | Description | Qty | Unit | Unit price | Line total
+GSE-LAV | Lavatory service cart, 150 gal | 3 | each | 23001.12 | 69003.36
+Notes

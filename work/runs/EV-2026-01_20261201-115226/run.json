@@ -1,0 +1,25 @@
+{
+  "run_id": "EV-2026-01_20261201-115226",
+  "event_dir": "data/raw/events/EV-2026-01",
+  "event_id": "EV-2026-01",
+  "started_at": "2026-12-01T11:52:26-06:00",
+  "t0": 1796147546.6188731,
+  "round": 1,
+  "raw_hashes": {
+    "data/raw/events/EV-2026-01/.DS_Store": "a0d4ed7b6235cebc",
+    "data/raw/events/EV-2026-01/bids/S01_lone.xlsx": "b48f143098c8594b",
+    "data/raw/events/EV-2026-01/bids/S02_redbird.xlsx": "677690fd0bd494aa",
+    "data/raw/events/EV-2026-01/bids/S04_mesa.pdf": "36f70960e3a3e368",
+    "data/raw/events/EV-2026-01/bids/S06_trinity.pdf": "0937200e5f3df223",
+    "data/raw/events/EV-2026-01/bids/S07_bluebonnet.xlsx": "1c032fdab75ca195",
+    "data/raw/events/EV-2026-01/bids/S10_brazos.pdf": "9fc07a05834142e2",
+    "data/raw/events/EV-2026-01/bids/S12_sabine.pdf": "fd23923f244f2fd7",
+    "data/raw/events/EV-2026-01/rfq.json": "36d96f3f228c71aa",
+    "data/raw/suppliers/supplier_history.csv": "2c80ff83f63fadb8",
+    "data/raw/benchmarks/benchmark_ranges_PLACEHOLDER.csv": "8f5a67b80e74932c",
+    "data/raw/benchmarks/usaspending_awards_2026-12-01.csv": "6a03af1f8a24ee7a",
+    "data/raw/benchmarks/usaspending_benchmarks.csv": "e8f77cea7e1e351f"
+  },
+  "benchmark_source": "usaspending_benchmarks.csv (PLACEHOLDER)",
+  "finished_at": "2026-12-01T12:01:47-06:00"
+}

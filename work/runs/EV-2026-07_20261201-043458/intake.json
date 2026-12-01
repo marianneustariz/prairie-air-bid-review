@@ -1,0 +1,350 @@
+{
+  "rfq": {
+    "event_id": "EV-2026-07",
+    "title": "Pre-conditioned air units, DFW",
+    "category": "Ground support equipment",
+    "issued": "2026-06-15",
+    "bids_due": "2026-07-06",
+    "required_by": "2027-01-02",
+    "lead_time_limit_days": 180,
+    "items": [
+      {
+        "item_code": "GSE-PCA",
+        "description": "Pre-conditioned air unit, 30 ton",
+        "qty": 4,
+        "unit": "each"
+      }
+    ],
+    "required_certifications": [
+      "Certificate of insurance",
+      "OEM warranty, 12 months minimum",
+      "UL or ETL electrical safety listing"
+    ],
+    "buyer": "Dana (fictional)"
+  },
+  "bids": [
+    {
+      "bid_id": "EV-2026-07:S01",
+      "event_id": "EV-2026-07",
+      "supplier_id": "S01",
+      "supplier_name": "Lone Star Ground Systems",
+      "source_file": "S01_lone.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 120,
+      "valid_until": "2026-08-29",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum",
+        "UL or ETL electrical safety listing"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-PCA",
+          "description": "Pre-conditioned air unit, 30 ton",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 65071.85,
+          "quoted_total": 260287.4,
+          "raw_price": 65071.85,
+          "raw_total": 260287.4,
+          "source_ref": "S01_lone.xlsx, sheet 'Bid', row 11",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 65071.85,
+          "line_cost_usd": 260287.4
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Prairie Air - Supplier Bid Form\nSupplier | Lone Star Ground Systems\nEvent ID | EV-2026-07\nCurrency | USD\nLead time (days) | 120\nBid valid until | 2026-08-29\nCertifications provided | Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing\nItem code | Description | Qty | Unit | Unit price | Line total\nGSE-PCA | Pre-conditioned air unit, 30 ton | 4 | each | 65071.85 | 260287.4\nNotes",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-07:S03",
+      "event_id": "EV-2026-07",
+      "supplier_id": "S03",
+      "supplier_name": null,
+      "source_file": "S03_gulf.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 120,
+      "valid_until": "2026-08-29",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum",
+        "UL or ETL electrical safety listing"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-PCA",
+          "description": "Pre-conditioned air unit, 30 ton",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 76300.34,
+          "quoted_total": 305201.36,
+          "raw_price": 76300.34,
+          "raw_total": 305201.36,
+          "source_ref": "S03_gulf.xlsx, sheet 'Quotation', row 6",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 76300.34,
+          "line_cost_usd": 305201.36
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "GULF COAST AVIATION EQUIPMENT\nQuotation for Prairie Air procurement\nRef: EV-2026-07\nPart # | Desc. | Quantity | UOM | Price Each | Extended\nGSE-PCA | Pre-conditioned air unit, 30 ton | 4 | each | 76300.34 | 305201.36\nTerms\nCurrency: USD\nDelivery: 120 days ARO\nValid until: 2026-08-29\nCerts: Certificate of insurance, OEM warranty, 12 months minimum, UL or ETL electrical safety listing",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-07:S05",
+      "event_id": "EV-2026-07",
+      "supplier_id": "S05",
+      "supplier_name": "Northwind Airside Ltd.",
+      "source_file": "S05_northwind.xlsx",
+      "format": "xlsx",
+      "currency": "CAD",
+      "lead_time_days": 60,
+      "valid_until": "2026-08-29",
+      "certs": [
+        "OEM warranty, 12 months minimum",
+        "UL or ETL electrical safety listing"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-PCA",
+          "description": "Pre-conditioned air unit, 30 ton",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 93943.4,
+          "quoted_total": 375773.6,
+          "raw_price": 93943.4,
+          "raw_total": 375773.6,
+          "source_ref": "S05_northwind.xlsx, sheet 'Bid', row 11",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 67639.248,
+          "line_cost_usd": 270556.99
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Prairie Air - Supplier Bid Form\nSupplier | Northwind Airside Ltd.\nEvent ID | EV-2026-07\nCurrency | CAD\nLead time (days) | 60\nBid valid until | 2026-08-29\nCertifications provided | OEM warranty, 12 months minimum; UL or ETL electrical safety listing\nItem code | Description | Qty | Unit | Unit price | Line total\nGSE-PCA | Pre-conditioned air unit, 30 ton | 4 | each | 93943.4 | 375773.6\nNotes",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-07:S06",
+      "event_id": "EV-2026-07",
+      "supplier_id": "S06",
+      "supplier_name": null,
+      "source_file": "S06_trinity.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 45,
+      "valid_until": "2026-08-29",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum",
+        "UL or ETL electrical safety listing"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-PCA",
+          "description": "Pre-conditioned air unit, 30 ton",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 75114.23,
+          "quoted_total": 300456.92,
+          "raw_price": "75,114.23",
+          "raw_total": "300,456.92",
+          "source_ref": "S06_trinity.pdf, line 'Item GSE-PCA'",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 75114.23,
+          "line_cost_usd": 300456.92
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "QUOTATION - Trinity Ramp Solutions\nEvent: EV-2026-07\nCurrency: USD\nLead time: 45 days\nValid until: 2026-08-29\nCertifications: Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing\nItem GSE-PCA: Pre-conditioned air unit, 30 ton - 4 x USD 75,114.23 per each = USD 300,456.92",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-07:S08",
+      "event_id": "EV-2026-07",
+      "supplier_id": "S08",
+      "supplier_name": "Pecos Ground Power",
+      "source_file": "S08_pecos.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 45,
+      "valid_until": "2026-08-29",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum",
+        "UL or ETL electrical safety listing"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-PCA",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 81360.6,
+          "quoted_total": 325442.4,
+          "raw_price": "81,360.60",
+          "raw_total": "325,442.40",
+          "source_ref": "S08_pecos.pdf, price table row 2",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 81360.6,
+          "line_cost_usd": 325442.4
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Pecos Ground Power - Quotation\nSupplier: Pecos Ground Power\nEvent: EV-2026-07\nCurrency: USD\nLead time: 45 days\nValid until: 2026-08-29\nCertifications: Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing\nItem code Description Qty Unit Unit price Line total\nGSE-PCA Pre-conditioned air unit, 30 ton 4 each 81,360.60 325,442.40",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-07:S10",
+      "event_id": "EV-2026-07",
+      "supplier_id": "S10",
+      "supplier_name": null,
+      "source_file": "S10_brazos.pdf",
+      "format": "pdf",
+      "currency": "USD",
+      "lead_time_days": 60,
+      "valid_until": "2026-08-29",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum",
+        "UL or ETL electrical safety listing"
+      ],
+      "notes": [
+        "Re: Prairie Air request EV-2026-07",
+        "Dear Prairie Air procurement team,",
+        "Thank you for the invitation to bid. We are pleased to offer 4 of the pre-conditioned air unit, 30 ton (your item",
+        "GSE-PCA) at $31,272.88 per unit. All prices are in USD. We can deliver within 60 days of your order, and this",
+        "offer holds until 2026-08-29.",
+        "We enclose: Certificate of insurance, OEM warranty, 12 months minimum, UL or ETL electrical safety listing.",
+        "Kind regards, Sales team"
+      ],
+      "lines": [
+        {
+          "item_code": "GSE-PCA",
+          "description": "Pre-conditioned air unit, 30 ton",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 31272.88,
+          "quoted_total": 125091.52,
+          "pack_size": 1,
+          "source_ref": "S10_brazos.pdf: override by bid-intake - \"4 of the pre-conditioned air unit, 30 ton (your item GSE-PCA) at $31,272.88 per unit\"",
+          "units_offered": 4.0,
+          "unit_price_usd": 31272.88,
+          "line_cost_usd": 125091.52
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "Brazos Aero Support\nRe: Prairie Air request EV-2026-07\nDear Prairie Air procurement team,\nThank you for the invitation to bid. We are pleased to offer 4 of the pre-conditioned air unit, 30 ton (your item\nGSE-PCA) at $31,272.88 per unit. All prices are in USD. We can deliver within 60 days of your order, and this\noffer holds until 2026-08-29.\nWe enclose: Certificate of insurance, OEM warranty, 12 months minimum, UL or ETL electrical safety listing.\nKind regards, Sales team",
+      "overrides_applied": [
+        {
+          "file": "S10_brazos.pdf",
+          "field": "line",
+          "value": {
+            "item_code": "GSE-PCA",
+            "description": "Pre-conditioned air unit, 30 ton",
+            "qty": 4,
+            "unit_price": 31272.88,
+            "unit": "each"
+          },
+          "evidence_quote": "4 of the pre-conditioned air unit, 30 ton (your item GSE-PCA) at $31,272.88 per unit",
+          "by": "bid-intake"
+        },
+        {
+          "file": "S10_brazos.pdf",
+          "field": "currency",
+          "value": "USD",
+          "evidence_quote": "All prices are in USD",
+          "by": "bid-intake"
+        },
+        {
+          "file": "S10_brazos.pdf",
+          "field": "lead_time_days",
+          "value": 60,
+          "evidence_quote": "We can deliver within 60 days of your order",
+          "by": "bid-intake"
+        },
+        {
+          "file": "S10_brazos.pdf",
+          "field": "valid_until",
+          "value": "2026-08-29",
+          "evidence_quote": "this offer holds until 2026-08-29",
+          "by": "bid-intake"
+        },
+        {
+          "file": "S10_brazos.pdf",
+          "field": "certs",
+          "value": [
+            "Certificate of insurance",
+            "OEM warranty, 12 months minimum",
+            "UL or ETL electrical safety listing"
+          ],
+          "evidence_quote": "We enclose: Certificate of insurance, OEM warranty, 12 months minimum, UL or ETL electrical safety listing.",
+          "by": "bid-intake"
+        }
+      ],
+      "overrides_rejected": [],
+      "fees": []
+    },
+    {
+      "bid_id": "EV-2026-07:S11",
+      "event_id": "EV-2026-07",
+      "supplier_id": "S11",
+      "supplier_name": null,
+      "source_file": "S11_panhandle.xlsx",
+      "format": "xlsx",
+      "currency": "USD",
+      "lead_time_days": 90,
+      "valid_until": "2026-08-29",
+      "certs": [
+        "Certificate of insurance",
+        "OEM warranty, 12 months minimum",
+        "UL or ETL electrical safety listing"
+      ],
+      "notes": [],
+      "lines": [
+        {
+          "item_code": "GSE-PCA",
+          "description": "Pre-conditioned air unit, 30 ton",
+          "qty": 4.0,
+          "quoted_unit": "each",
+          "quoted_price": 73074.12,
+          "quoted_total": 292296.48,
+          "raw_price": 73074.12,
+          "raw_total": 292296.48,
+          "source_ref": "S11_panhandle.xlsx, sheet 'Quotation', row 6",
+          "pack_size": 1,
+          "units_offered": 4.0,
+          "unit_price_usd": 73074.12,
+          "line_cost_usd": 292296.48
+        }
+      ],
+      "parse_problems": [],
+      "full_text": "PANHANDLE AIRPORT PRODUCTS\nQuotation for Prairie Air procurement\nRef: EV-2026-07\nPart # | Desc. | Quantity | UOM | Price Each | Extended\nGSE-PCA | Pre-conditioned air unit, 30 ton | 4 | each | 73074.12 | 292296.48\nTerms\nCurrency: USD\nDelivery: 90 days ARO\nValid until: 2026-08-29\nCerts: Certificate of insurance, OEM warranty, 12 months minimum, UL or ETL electrical safety listing",
+      "overrides_applied": [],
+      "overrides_rejected": [],
+      "fees": []
+    }
+  ]
+}

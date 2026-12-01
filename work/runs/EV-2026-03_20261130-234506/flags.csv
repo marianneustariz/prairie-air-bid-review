@@ -1,0 +1,5 @@
+bid_id,supplier_id,code,severity,message,evidence,fix_by,raised_by,review_round
+EV-2026-03:S05,S05,CURRENCY_CONVERTED,info,Quoted in CAD. Converted at 0.72 USD per CAD (rate as of 2026-11-15). The final price depends on the rate on the payment date.,S05_northwind.xlsx: Currency CAD,dana,rules,1
+EV-2026-03:S07,S07,MISSING_CERT,block,"Required document missing: OEM warranty, 12 months minimum. Ask the supplier for it before award.",S07_bluebonnet.xlsx: certifications listed: Certificate of insurance; EPA Tier 4 Final / CARB engine certificate,dana,rules,1
+EV-2026-03:S07,S07,ARITHMETIC,warn,"GSE-GPU-90: the line total 324,554.44 does not equal quantity x price (278,189.52). The higher figure is used; ask the supplier which is right.","S07_bluebonnet.xlsx, sheet 'Quotation', row 6",dana,rules,1
+EV-2026-03:S12,S12,PRICE_LOW,block,"GSE-GPU-90: $25,059.01 each is only 46% of the benchmark middle price ($55,000). Too good to be true: confirm the model, scope and price in writing before award.","S12_sabine.pdf, line 'Item GSE-GPU-90'",dana,rules,1

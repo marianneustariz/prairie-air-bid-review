@@ -1,0 +1,2 @@
+item_code,description,benchmark_low,benchmark_median,benchmark_high,bids_median_unit_price,n_bids,bids_vs_benchmark,source
+GSE-LAV,"Lavatory service cart, 150 gal",19000.0,25000.0,31000.0,25263.62,8,1.011,benchmark_ranges_PLACEHOLDER.csv

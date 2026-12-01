@@ -1,0 +1,56 @@
+[
+  {
+    "file": "S06_trinity.pdf",
+    "supplier_id": "S06",
+    "planted": []
+  },
+  {
+    "file": "S01_lone.xlsx",
+    "supplier_id": "S01",
+    "planted": []
+  },
+  {
+    "file": "S07_bluebonnet.xlsx",
+    "supplier_id": "S07",
+    "planted": []
+  },
+  {
+    "file": "S11_panhandle.xlsx",
+    "supplier_id": "S11",
+    "planted": [
+      {
+        "code": "MISSING_CERT",
+        "detail": "Certificate of insurance"
+      }
+    ]
+  },
+  {
+    "file": "S08_pecos.pdf",
+    "supplier_id": "S08",
+    "planted": []
+  },
+  {
+    "file": "S03_gulf.xlsx",
+    "supplier_id": "S03",
+    "planted": []
+  },
+  {
+    "file": "S04_mesa.pdf",
+    "supplier_id": "S04",
+    "planted": [
+      {
+        "code": "POOR_HISTORY",
+        "detail": "on-time rate 73%"
+      },
+      {
+        "code": "PRICE_OUTLIER",
+        "detail": "GSE-LAV at 1.6x"
+      }
+    ]
+  },
+  {
+    "file": "S02_redbird.xlsx",
+    "supplier_id": "S02",
+    "planted": []
+  }
+]

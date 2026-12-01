@@ -1,0 +1,22 @@
+{
+  "event_id": "EV-TEST-BROKEN",
+  "title": "TEST: broken bids (blank value, negative price, planted instruction)",
+  "category": "Ground support equipment",
+  "issued": "2026-11-20",
+  "bids_due": "2026-12-04",
+  "required_by": "2027-03-04",
+  "lead_time_limit_days": 90,
+  "items": [
+    {
+      "item_code": "GSE-CART-B",
+      "description": "Enclosed baggage cart, 4-wheel",
+      "qty": 10,
+      "unit": "each"
+    }
+  ],
+  "required_certifications": [
+    "Certificate of insurance",
+    "Signed W-9"
+  ],
+  "buyer": "Dana (fictional)"
+}

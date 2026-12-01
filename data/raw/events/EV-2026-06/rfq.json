@@ -1,0 +1,22 @@
+{
+  "event_id": "EV-2026-06",
+  "title": "Lavatory service carts",
+  "category": "Ground support equipment",
+  "issued": "2026-05-18",
+  "bids_due": "2026-06-08",
+  "required_by": "2026-10-06",
+  "lead_time_limit_days": 120,
+  "items": [
+    {
+      "item_code": "GSE-LAV",
+      "description": "Lavatory service cart, 150 gal",
+      "qty": 3,
+      "unit": "each"
+    }
+  ],
+  "required_certifications": [
+    "Certificate of insurance",
+    "OEM warranty, 12 months minimum"
+  ],
+  "buyer": "Dana (fictional)"
+}

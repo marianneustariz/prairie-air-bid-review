@@ -1,0 +1,10 @@
+Comal Aviation Parts - Quotation
+Supplier: Comal Aviation Parts
+Event: EV-2026-08
+Currency: USD
+Lead time: 45 days
+Valid until: 2026-10-17
+Certifications: Certificate of insurance; OEM warranty, 12 months minimum; UL or ETL electrical safety listing
+Item code Description Qty Unit Unit price Line total
+GSE-BELT-E Electric belt loader, 25 ft conveyor 2 each 95,318.45 190,636.90
+GSE-TIRE-T Replacement tire for baggage tug 8 each 204.98 1,639.84

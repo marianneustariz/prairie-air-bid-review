@@ -1,0 +1,22 @@
+{
+  "event_id": "EV-2026-09",
+  "title": "Passenger stairs for remote stands",
+  "category": "Ground support equipment",
+  "issued": "2026-09-14",
+  "bids_due": "2026-10-05",
+  "required_by": "2027-02-02",
+  "lead_time_limit_days": 120,
+  "items": [
+    {
+      "item_code": "GSE-STAIR",
+      "description": "Towable passenger stairs, regional jet",
+      "qty": 4,
+      "unit": "each"
+    }
+  ],
+  "required_certifications": [
+    "Certificate of insurance",
+    "OEM warranty, 12 months minimum"
+  ],
+  "buyer": "Dana (fictional)"
+}

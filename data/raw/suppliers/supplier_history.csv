@@ -1,0 +1,15 @@
+supplier_id,supplier_name,orders_last_3_years,on_time_rate,last_late_delivery
+S01,Lone Star Ground Systems,14,0.96,
+S02,Redbird GSE Supply,9,0.91,2026-06-05
+S03,Gulf Coast Aviation Equipment,11,0.88,2026-05-03
+S04,Mesa Tow & Tug Co.,7,0.73,2026-04-10
+S05,Northwind Airside Ltd.,5,0.93,2026-01-31
+S06,Trinity Ramp Solutions,16,0.97,
+S07,Bluebonnet Industrial Supply,21,0.84,2026-07-21
+S08,Pecos Ground Power,6,0.90,2026-01-17
+S09,Caddo Fleet & Equipment,8,0.78,2026-09-10
+S10,Brazos Aero Support,4,0.95,2026-08-16
+S11,Panhandle Airport Products,12,0.89,2026-05-20
+S12,Sabine Safety Wholesale,19,0.92,2026-06-30
+S13,Llano Equipment Leasing & Sales,3,0.86,2026-01-03
+S14,Comal Aviation Parts,10,0.94,2026-05-05

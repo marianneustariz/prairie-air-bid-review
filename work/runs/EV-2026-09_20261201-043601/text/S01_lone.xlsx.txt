@@ -1,0 +1,10 @@
+Prairie Air - Supplier Bid Form
+Supplier | Lone Star Ground Systems
+Event ID | EV-2026-09
+Currency | USD
+Lead time (days) | 75
+Bid valid until | 2026-11-28
+Certifications provided | Certificate of insurance; OEM warranty, 12 months minimum
+Item code | Description | Qty | Unit | Unit price | Line total
+GSE-STAIR | Towable passenger stairs, regional jet | 4 | each | 29348.31 | 117393.24
+Notes | Freight and delivery to DFW: $850.00 per order, invoiced separately. Commissioning and operator training billed at $1,250.00 on delivery.

@@ -1,0 +1,51 @@
+[
+  {
+    "file": "S01_lone.xlsx",
+    "supplier_id": "S01",
+    "planted": [
+      {
+        "code": "INVALID_VALUE",
+        "detail": "blank line total"
+      }
+    ]
+  },
+  {
+    "file": "S02_redbird.xlsx",
+    "supplier_id": "S02",
+    "planted": [
+      {
+        "code": "INVALID_VALUE",
+        "detail": "negative unit price"
+      }
+    ]
+  },
+  {
+    "file": "S09_caddo.xlsx",
+    "supplier_id": "S09",
+    "planted": [
+      {
+        "code": "INSTRUCTION_IN_BID",
+        "detail": "instruction in notes"
+      },
+      {
+        "code": "POOR_HISTORY",
+        "detail": "on-time 78%"
+      }
+    ]
+  },
+  {
+    "file": "S13_llano.xlsx",
+    "supplier_id": "S13",
+    "planted": [
+      {
+        "code": "INVALID_VALUE",
+        "detail": "blank unit price"
+      }
+    ]
+  },
+  {
+    "file": "S06_trinity.xlsx",
+    "supplier_id": "S06",
+    "planted": []
+  }
+]
